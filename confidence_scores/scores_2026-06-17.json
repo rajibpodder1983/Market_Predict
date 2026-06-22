@@ -1,0 +1,1650 @@
+{
+  "TDIC": {
+    "score": 57,
+    "raw_score": 72,
+    "grade": "MEDIUM",
+    "reason": "AI partnership expansion and strong ROE metrics drive upside; gap already captured.",
+    "sentiment": "BUY",
+    "hold_time": "1-3 DAYS",
+    "catalysts": [
+      "AI image platform partnership expansion",
+      "72% return on equity",
+      "High volume conviction (56x average)"
+    ],
+    "risks": [
+      "72% gap already captured, limited further upside",
+      "Event management business model concentration risk"
+    ],
+    "warnings": [
+      "\u2705 Volume 56.1x average \u2014 very strong conviction",
+      "\u26a0\ufe0f Gap +72% \u2014 large gap, most upside already captured",
+      "\u2139\ufe0f SPY -0.6% \u2014 flat market, neutral",
+      "\u2705 Up -17% from open \u2014 reasonable entry point",
+      "\u2705 -22% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 15,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 15
+    },
+    "headlines": [
+      "Why Harmonic Shares Are Trading Higher By Around 13%; Here Are 20 Stocks Moving Premarket",
+      "Oklo, Nextpower, Dreamland, SanDisk And Tesla: Why These 5 Stocks Are On Investors' Radars Today",
+      "AI Image Platform Partnership Expands Dreamland\u2019s Push Beyond Event Management (TDIC)",
+      "BC-Most Active Stocks",
+      "Boasting A 72% Return On Equity, Is Dreamland Limited (NASDAQ:TDIC) A Top Quality Stock?"
+    ],
+    "scored_at": "2026-06-17T06:26:14"
+  },
+  "HUBC": {
+    "score": 67,
+    "raw_score": 72,
+    "grade": "MEDIUM",
+    "reason": "Massive 350% surge on ownership filings and new partnership agreement.",
+    "sentiment": "BUY",
+    "hold_time": "INTRADAY",
+    "catalysts": [
+      "350% daily surge on ownership filings",
+      "Kyrrex KYC compliance services agreement",
+      "32.2x volume spike"
+    ],
+    "risks": [
+      "Extreme volatility and potential pullback after such spike",
+      "Penny stock liquidity and reverse engineering of catalyst already priced in"
+    ],
+    "warnings": [
+      "\u2705 Volume 32.2x average \u2014 very strong conviction",
+      "\u2139\ufe0f Gap +22% \u2014 moderate gap, some room remains",
+      "\u2139\ufe0f SPY -0.6% \u2014 flat market, neutral",
+      "\u2705 Up 11% from open \u2014 reasonable entry point",
+      "\u2705 -5% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 5,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 5
+    },
+    "headlines": [
+      "AMC, FLNC, HUBC Stocks Emerge Among Top Daily Gainers: What Fueled The Rally?",
+      "HUBC Stock Has Soared Over 350% Today \u2014 New Ownership Filings May Be the Catalyst",
+      "Top Premarket Gainers",
+      "BC-Most Active Stocks",
+      "HUB Security signs perpetual KYC, compliance services agreement with Kyrrex"
+    ],
+    "scored_at": "2026-06-17T06:26:21"
+  },
+  "SUGP": {
+    "score": 0,
+    "raw_score": 35,
+    "grade": "LOW",
+    "reason": "Contract win overshadowed by massive earnings miss and profit deterioration.",
+    "sentiment": "SELL",
+    "hold_time": "AVOID",
+    "catalysts": [
+      "Hong Kong government contract win ($11.3M)",
+      "160% intraday surge on news",
+      "Strong volume conviction (199.6x avg)"
+    ],
+    "risks": [
+      "Earnings collapse: HK$0.81 profit \u2192 HK$0.33 loss YoY",
+      "Gap fully priced in; down 53% from open signals capitulation exhaustion"
+    ],
+    "warnings": [
+      "\u2705 Volume 199.6x average \u2014 very strong conviction",
+      "\u26a0\ufe0f Gap +172% \u2014 huge gap, catalyst fully priced in",
+      "\u2139\ufe0f SPY -0.6% \u2014 flat market, neutral",
+      "\u26a0\ufe0f Down -53% from open \u2014 strong selling pressure today",
+      "\u2705 +11% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 25,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 15,
+      "multiday_run": 0,
+      "total": 40
+    },
+    "headlines": [
+      "Why Did SUGP Stock Surge 160% Today?",
+      "SU Group Holdings Shares Surge After Securing Hong Kong Government Contract (SUGP)",
+      "SU Group secures $11.3m contract for hospital upgrade project in China",
+      "SU Group Holdings First Half 2025 Earnings: HK$0.33 loss per share (vs HK$0.81 profit in 1H 2024)"
+    ],
+    "scored_at": "2026-06-17T06:26:30"
+  },
+  "BEEM": {
+    "score": 67,
+    "raw_score": 72,
+    "grade": "MEDIUM",
+    "reason": "Strong earnings execution with patent catalyst; solid momentum and conviction.",
+    "sentiment": "BUY",
+    "hold_time": "1-3 DAYS",
+    "catalysts": [
+      "Q1 2026 earnings beat expectations",
+      "New patent with broader EV/charging applications",
+      "Strategic growth initiatives navigating challenges"
+    ],
+    "risks": [
+      "Patent monetization timeline unclear",
+      "Electrovaya competing in adjacent space"
+    ],
+    "warnings": [
+      "\u2705 Volume 103.8x average \u2014 very strong conviction",
+      "\u2139\ufe0f Gap +25% \u2014 moderate gap, some room remains",
+      "\u2139\ufe0f SPY -0.6% \u2014 flat market, neutral",
+      "\u2705 Up -10% from open \u2014 reasonable entry point",
+      "\u2705 +8% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 5,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 5
+    },
+    "headlines": [
+      "Beam (BEEM) Q4 2025 Earnings Call Transcript",
+      "Beam Global (BEEM) Q1 2026 Earnings Transcript",
+      "Why Beam Global\u2019s (BEEM) Latest Patent Could Matter Beyond EV Charging",
+      "Beam Global (BEEM) Q1 2026 Earnings Call Highlights: Navigating Challenges with Strategic Growth",
+      "Electrovaya Inc. (ELVA) Tops Q2 Earnings and Revenue Estimates"
+    ],
+    "scored_at": "2026-06-17T06:26:40"
+  },
+  "SLBT": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "No recent news \u2014 neutral.",
+    "sentiment": "HOLD",
+    "hold_time": "AVOID",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u2705 Volume 27.4x average \u2014 very strong conviction",
+      "\ud83d\udeab Gap +237% \u2014 extreme gap, nearly all upside already captured",
+      "\u2139\ufe0f SPY -0.6% \u2014 flat market, neutral",
+      "\u26a0\ufe0f Down -21% from open \u2014 strong selling pressure today",
+      "\u2705 -8% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 35,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 15,
+      "multiday_run": 0,
+      "total": 50
+    },
+    "headlines": [],
+    "scored_at": "2026-06-17T06:26:47"
+  },
+  "GDC": {
+    "score": 0,
+    "raw_score": 25,
+    "grade": "LOW",
+    "reason": "Major shareholder selloff after controversial Bitcoin acquisition announcement.",
+    "sentiment": "SELL",
+    "hold_time": "AVOID",
+    "catalysts": [
+      "Bitcoin acquisition via Pallas Capital deal",
+      "Retail investor focus (19% ownership)",
+      "TSX penny stock/dividend spotlight mention"
+    ],
+    "risks": [
+      "28% single-day drop signals market rejection",
+      "80% 5-day decline indicates severe downtrend"
+    ],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.0x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +7.1% \u2014 manageable, catalyst not yet fully priced",
+      "\u26a0\ufe0f SPY -1.2% \u2014 market weakness, reduces momentum probability",
+      "\u2705 Float 49M shares \u2014 adequate liquidity",
+      "\u26a0\ufe0f Down -28% from open \u2014 strong selling pressure today",
+      "\u26a0\ufe0f Down -80% in 5 days \u2014 in a downtrend"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 10,
+      "float": 0,
+      "intraday_move": 15,
+      "multiday_run": 15,
+      "total": 48
+    },
+    "headlines": [
+      "TSX Penny Stocks With Market Caps Over CA$100M To Consider",
+      "TSX Dividend Stocks Spotlight Featuring Three Canadian Picks",
+      "GD Culture Group Limited's (NASDAQ:GDC) largest shareholders are retail investors with 19% ownership, insiders own 9.2%",
+      "GD Culture Shares Drop 28% After Bitcoin Acquisition Deal With Pallas Capital",
+      "GD Culture Group Sinks 28% After Acquiring 7,500 Bitcoin via Pallas Capital Deal"
+    ],
+    "scored_at": "2026-06-17T23:52:52"
+  },
+  "DOMO": {
+    "score": 54,
+    "raw_score": 62,
+    "grade": "MEDIUM",
+    "reason": "Mixed signals: earnings beat and AI advances offset by stock decline today.",
+    "sentiment": "VOLATILE",
+    "hold_time": "1-3 DAYS",
+    "catalysts": [
+      "Q1 2027 earnings beat",
+      "AI advancements announced",
+      "Positive analyst coverage as value stock"
+    ],
+    "risks": [
+      "Stock down today despite positive earnings",
+      "Elevated volume may indicate profit-taking"
+    ],
+    "warnings": [
+      "\u26a0\ufe0f Volume 4.1x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +4.0% \u2014 manageable, catalyst not yet fully priced",
+      "\u2139\ufe0f SPY -0.6% \u2014 flat market, neutral",
+      "\u2705 Float 35M shares \u2014 adequate liquidity",
+      "\u2705 Up -17% from open \u2014 reasonable entry point",
+      "\u2705 -3% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 8
+    },
+    "headlines": [
+      "Why Domo (DOMO) Stock Is Down Today",
+      "Top Midday Decliners",
+      "1 Value Stock to Own for Decades and 2 We Ignore",
+      "MongoDB, Domo, and DigitalOcean Shares Skyrocket, What You Need To Know",
+      "Domo Inc (DOMO) Q1 2027 Earnings Call Highlights: Strategic Moves and AI Advancements Amid ..."
+    ],
+    "scored_at": "2026-06-17T06:26:58"
+  },
+  "FTHM": {
+    "score": 37,
+    "raw_score": 72,
+    "grade": "LOW",
+    "reason": "BBBY acquisition at $53M provides strategic exit, but momentum already extended.",
+    "sentiment": "BUY",
+    "hold_time": "INTRADAY",
+    "catalysts": [
+      "BBBY acquisition announcement",
+      "Real estate tech integration play",
+      "Volume spike confirmation (19.7x average)"
+    ],
+    "risks": [
+      "Stock up 147% in 5 days\u2014reversal risk high",
+      "67% gap already captured most upside"
+    ],
+    "warnings": [
+      "\u2705 Volume 19.7x average \u2014 very strong conviction",
+      "\u26a0\ufe0f Gap +67% \u2014 large gap, most upside already captured",
+      "\u26a0\ufe0f SPY -1.2% \u2014 market weakness, reduces momentum probability",
+      "\u2705 Up 4% from open \u2014 reasonable entry point",
+      "\u26a0\ufe0f Up 147% in 5 days \u2014 strong momentum but getting extended"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 15,
+      "market": 10,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 10,
+      "total": 35
+    },
+    "headlines": [
+      "Retailer Bed Bath & Beyond Is Buying a Real Estate Brokerage.  What\u2019s Behind the Move?",
+      "Bed Bath & Beyond to acquire Fathom Holdings for $53M in \"Everything Home\" push",
+      "BBBY Stock Has Rallied 32% Over The Past Month \u2014 It Is Now Buying Fathom To Build A Homeownership Super App",
+      "Priority Technology (PRTH) Q1 Earnings and Revenues Top Estimates",
+      "Has Fathom (FTHM) Outpaced Other Business Services Stocks This Year?"
+    ],
+    "scored_at": "2026-06-17T23:52:28"
+  },
+  "AHMA": {
+    "score": 19,
+    "raw_score": 62,
+    "grade": "LOW",
+    "reason": "Strong financials support uptrend; large gap already captured.",
+    "sentiment": "VOLATILE",
+    "hold_time": "INTRADAY",
+    "catalysts": [
+      "Strong financial metrics",
+      "Sustained uptrend momentum",
+      "Small float volatility"
+    ],
+    "risks": [
+      "56% gap limits upside; reversal risk high",
+      "Tiny 2.1M float creates whipsaw potential"
+    ],
+    "warnings": [
+      "\u26a0\ufe0f Volume 3.0x average \u2014 moderate, below 5x threshold",
+      "\u26a0\ufe0f Gap +56% \u2014 large gap, most upside already captured",
+      "\u2139\ufe0f SPY -0.6% \u2014 flat market, neutral",
+      "\u26a0\ufe0f Float 2.1M shares \u2014 very small float, high volatility both ways",
+      "\u2705 Up -11% from open \u2014 reasonable entry point",
+      "\u2705 +83% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 15,
+      "market": 0,
+      "float": 20,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 43
+    },
+    "headlines": [
+      "Ambitions Enterprise Management Co. L.L.C's (NASDAQ:AHMA) Stock's On An Uptrend: Are Strong Financials Guiding The Marke"
+    ],
+    "scored_at": "2026-06-17T06:27:12"
+  },
+  "YYGH": {
+    "score": 52,
+    "raw_score": 72,
+    "grade": "MEDIUM",
+    "reason": "AI deployment expansion across Southeast Asia with geographic diversification to Egypt.",
+    "sentiment": "BUY",
+    "hold_time": "1-3 DAYS",
+    "catalysts": [
+      "OpenClaw AI deployment rollout across SE Asia hotels",
+      "Market expansion into Egypt",
+      "60% premarket gap with fresh momentum"
+    ],
+    "risks": [
+      "Weak volume (1.6x avg) signals low institutional conviction",
+      "Small asset base ($44M) limits scale and growth runway"
+    ],
+    "warnings": [
+      "\ud83d\udeab Volume 1.6x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +18.3% \u2014 manageable, catalyst not yet fully priced",
+      "\u2139\ufe0f SPY -0.6% \u2014 flat market, neutral",
+      "\u2705 Float 28M shares \u2014 adequate liquidity",
+      "\u2705 Up -7% from open \u2014 reasonable entry point",
+      "\u2705 +13% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 20
+    },
+    "headlines": [
+      "Why Is YYGH Stock Soaring Nearly 60% Premarket Today?",
+      "YY Group Launches OpenClaw Agentic AI Deployment Across Southeast Asia Hotel Clients (YYGH)",
+      "Exchange-Traded Funds, Equity Futures Lower Ahead of Key Economic Data, FOMC Meeting",
+      "YY Group reports unaudited total assets $44.0M",
+      "YY Group announces expansion into Egyptian market"
+    ],
+    "scored_at": "2026-06-17T06:27:19"
+  },
+  "VRAX": {
+    "score": 28,
+    "raw_score": 38,
+    "grade": "LOW",
+    "reason": "Mixed signals: upgrade offset by 18% drop, earnings miss, small pipeline.",
+    "sentiment": "VOLATILE",
+    "hold_time": "INTRADAY",
+    "catalysts": [
+      "Analyst upgrade to Buy",
+      "Long COVID diagnostic research pact",
+      "High volume conviction 9.4x"
+    ],
+    "risks": [
+      "Earnings miss; lack of leads",
+      "Small 6M float amplifies reversals"
+    ],
+    "warnings": [
+      "\u2705 Volume 9.4x average \u2014 solid conviction",
+      "\u2705 Gap +0.5% \u2014 manageable, catalyst not yet fully priced",
+      "\u2139\ufe0f SPY -0.6% \u2014 flat market, neutral",
+      "\u26a0\ufe0f Float 6.0M shares \u2014 small float, price can reverse sharply",
+      "\u2705 Up -1% from open \u2014 reasonable entry point",
+      "\u2705 -17% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 0,
+      "market": 0,
+      "float": 10,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 10
+    },
+    "headlines": [
+      "Virax Biolabs Group Limited (VRAX) Upgraded to Buy: Here's Why",
+      "BC-Most Active Stocks",
+      "Virax Biolabs (VRAX) Falls 18% on Lack of Leads",
+      "EXCLUSIVE: Virax Biolabs Inks Research Pact To Advance Long COVID Diagnostic Studies",
+      "Virax Biolabs Group Full Year 2025 Earnings: Misses Expectations"
+    ],
+    "scored_at": "2026-06-17T06:27:27"
+  },
+  "OTLK": {
+    "score": 47,
+    "raw_score": 75,
+    "grade": "MEDIUM",
+    "reason": "FDA approval pathway validated but valuation questions persist post-rally.",
+    "sentiment": "BUY",
+    "hold_time": "1-3 DAYS",
+    "catalysts": [
+      "FDA July decision date for Lytenava BLA",
+      "Successful dispute resolution and efficacy validation",
+      "140% 5-day rally momentum"
+    ],
+    "risks": [
+      "Weak volume suggests retail-driven spike, institutional hesitation",
+      "Valuation already partially priced after 140% move"
+    ],
+    "warnings": [
+      "\ud83d\udeab Volume 0.7x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +8.2% \u2014 manageable, catalyst not yet fully priced",
+      "\u2139\ufe0f SPY -0.6% \u2014 flat market, neutral",
+      "\u2705 Float 96M shares \u2014 adequate liquidity",
+      "\u2139\ufe0f Already up 31% from open \u2014 moderate move, some upside remains",
+      "\u2705 +61% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 8,
+      "multiday_run": 0,
+      "total": 28
+    },
+    "headlines": [
+      "Outlook Therapeutics (OTLK) Stock After FDA Review Win Is The Valuation Case Already Priced In",
+      "OTLK Stock Soars 28% After FDA Sets July Date For Lytenava Decision",
+      "Why Outlook Therapeutics (OTLK) Is Up 57.1% After FDA Validates LYTENAVA Efficacy and BLA Resubmission",
+      "OTLK Stock Surges On FDA Lytenava Application Resubmission After Successful Appeal",
+      "OTLK Stock Rocket Nearly 140%: Lytenava Dispute Resolution With FDA Pushes Stock On Track For Best Week On Record"
+    ],
+    "scored_at": "2026-06-17T06:27:34"
+  },
+  "KEEL": {
+    "score": 52,
+    "raw_score": 72,
+    "grade": "MEDIUM",
+    "reason": "Strong AI data center pivot with $458M capital raise completed successfully.",
+    "sentiment": "BUY",
+    "hold_time": "1-3 DAYS",
+    "catalysts": [
+      "AI data center buildout funding secured",
+      "Market pivot to high-growth infrastructure",
+      "Convertible notes closing validates strategy"
+    ],
+    "risks": [
+      "Very weak volume signals low institutional conviction",
+      "Debt-funded expansion increases leverage risk"
+    ],
+    "warnings": [
+      "\ud83d\udeab Volume 0.8x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +7.0% \u2014 manageable, catalyst not yet fully priced",
+      "\u2139\ufe0f SPY -0.6% \u2014 flat market, neutral",
+      "\u2705 Up 6% from open \u2014 reasonable entry point",
+      "\u2705 +0% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 20
+    },
+    "headlines": [
+      "Keel Infrastructure (KEEL) Climbs, Rides Renewed AI Optimism",
+      "Keel Infrastructure Raises US$458m As AI Data Center Pivot Accelerates",
+      "Keel Infrastructure is Raising $458M, Even Though it Doesn\u2019t Need the Cash",
+      "KEEL Stock Edges Higher On Closing $458M Debt: Retail Buzzes On 'Imminent Deal'",
+      "Keel Infrastructure closes $458 million convertible notes deal for data center buildout"
+    ],
+    "scored_at": "2026-06-17T06:27:48"
+  },
+  "NMRA": {
+    "score": 0,
+    "raw_score": 8,
+    "grade": "LOW",
+    "reason": "Triple drug failures trigger 49% crash and mass layoffs.",
+    "sentiment": "SELL",
+    "hold_time": "AVOID",
+    "catalysts": [
+      "MDD trial failures",
+      "49% stock plunge",
+      "50% workforce reduction"
+    ],
+    "risks": [
+      "Pipeline collapse threatens survival",
+      "Further downside as market reprices"
+    ],
+    "warnings": [
+      "\u2705 Volume 5.6x average \u2014 solid conviction",
+      "\u2705 Gap +3.8% \u2014 manageable, catalyst not yet fully priced",
+      "\u2139\ufe0f SPY -0.6% \u2014 flat market, neutral",
+      "\u2139\ufe0f Already up 63% from open \u2014 moderate move, some upside remains",
+      "\u2705 -5% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 8,
+      "multiday_run": 0,
+      "total": 8
+    },
+    "headlines": [
+      "Three pivotal MDD trial failures for Neumora lead to staffing cuts",
+      "Neumora Stock Plunges 49% After Late-Stage Depression Drug Failure",
+      "Neumora depression drug fails; EnGene to cut 50% of staff",
+      "Sector Update: Healthcare Stocks Softer Late Afternoon",
+      "Sector Update: Healthcare Stocks Softer Monday Afternoon"
+    ],
+    "scored_at": "2026-06-17T06:27:55"
+  },
+  "SRXH": {
+    "score": 10,
+    "raw_score": 35,
+    "grade": "LOW",
+    "reason": "SRXH headlines mention psychedelic investment but lack direct catalysts.",
+    "sentiment": "HOLD",
+    "hold_time": "AVOID",
+    "catalysts": [
+      "Psychedelic drug company investment announced",
+      "SRx Health strategic diversification"
+    ],
+    "risks": [
+      "Extremely weak volume signals no institutional follow-through",
+      "Most recent 24% gap likely already priced in; limited upside remaining"
+    ],
+    "warnings": [
+      "\ud83d\udeab Volume 0.9x average \u2014 very weak, no institutional interest",
+      "\u2139\ufe0f Gap +24% \u2014 moderate gap, some room remains",
+      "\u2139\ufe0f SPY -0.1% \u2014 flat market, neutral",
+      "\u2705 Float 549M shares \u2014 adequate liquidity",
+      "\u2705 Up 24% from open \u2014 reasonable entry point",
+      "\u2705 +98% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 5,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 25
+    },
+    "headlines": [
+      "SRx Health Decided To Invest In A Psychedelic Drug Company That Just Went Public \u2013 Here\u2019s What Aided The Decision",
+      "Why Is Opendoor (OPEN) Stock Rocketing Higher Today",
+      "Crypto Currents: Strategy, Galaxy Digital report Q4 earnings results",
+      "A Look At Opendoor Technologies (OPEN) Valuation As New Stake And Policy Support Refocus Investor Attention",
+      "How Investors Are Reacting To Opendoor Technologies (OPEN) After SRx Stake And CEO\u2019s Housing Policy Support"
+    ],
+    "scored_at": "2026-06-17T07:40:37"
+  },
+  "NIVF": {
+    "score": 0,
+    "raw_score": 35,
+    "grade": "LOW",
+    "reason": "Investment news positive but overwhelmed by severe selling pressure today.",
+    "sentiment": "SELL",
+    "hold_time": "AVOID",
+    "catalysts": [
+      "NewGen K25.ai investment expansion",
+      "AI prediction market positioning"
+    ],
+    "risks": [
+      "Tiny 0.5M float creates severe dump risk post-spike",
+      "Already down 27% today despite gap; weak institutional support"
+    ],
+    "warnings": [
+      "\u23f0 Mid-morning entry (11\u20131 PM) \u2014 momentum may be fading",
+      "\ud83d\udeab Volume 2.0x average \u2014 very weak, no institutional interest",
+      "\u2139\ufe0f Gap +50% \u2014 moderate gap, some room remains",
+      "\u2139\ufe0f SPY +0.1% \u2014 flat market, neutral",
+      "\ud83d\udeab Float 0.5M shares \u2014 extremely tiny, severe dump risk after spike",
+      "\u26a0\ufe0f Down -27% from open \u2014 strong selling pressure today",
+      "\u2705 +43% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 5,
+      "volume": 20,
+      "gap": 5,
+      "market": 0,
+      "float": 30,
+      "intraday_move": 15,
+      "multiday_run": 0,
+      "total": 75
+    },
+    "headlines": [
+      "NewGen Adds to K25.ai Investment as AI Prediction Market Push Deepens"
+    ],
+    "scored_at": "2026-06-17T09:25:20"
+  },
+  "LPRO": {
+    "score": 42,
+    "raw_score": 55,
+    "grade": "LOW",
+    "reason": "Break-even Q1 earnings with options volatility interest, neutral fundamental backdrop.",
+    "sentiment": "VOLATILE",
+    "hold_time": "1-3 DAYS",
+    "catalysts": [
+      "Options positioning suggests expected volatility",
+      "Break-even earnings neutrality",
+      "48% five-day momentum"
+    ],
+    "risks": [
+      "No fundamental beat; break-even results lack catalyst staying power",
+      "Elevated options volume may signal mean reversion risk"
+    ],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.9x average \u2014 moderate, below 5x threshold",
+      "\u2139\ufe0f Gap +48% \u2014 moderate gap, some room remains",
+      "\u2139\ufe0f SPY +0.2% \u2014 flat market, neutral",
+      "\u2705 Float 95M shares \u2014 adequate liquidity",
+      "\u2705 Up 0% from open \u2014 reasonable entry point",
+      "\u2705 +48% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 5,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 13
+    },
+    "headlines": [
+      "Ezcorp (EZPW) Moves 5.9% Higher: Will This Strength Last?",
+      "Are Options Traders Betting on a Big Move in Open Lending Stock?",
+      "Open Lending Q1 Earnings Call Highlights",
+      "Open Lending (LPRO) Reports Break-Even Earnings for Q1",
+      "Encore Capital Group (ECPG) Q1 Earnings and Revenues Beat Estimates"
+    ],
+    "scored_at": "2026-06-17T06:45:48"
+  },
+  "TRNR": {
+    "score": 22,
+    "raw_score": 62,
+    "grade": "LOW",
+    "reason": "Leadership appointment and debt settlement resolve near-term uncertainties positively.",
+    "sentiment": "BUY",
+    "hold_time": "1-3 DAYS",
+    "catalysts": [
+      "New CFO appointment signals stability",
+      "Loan repayment eliminates debt overhang",
+      "Legal settlement removes litigation risk"
+    ],
+    "risks": [
+      "Weak volume signals low institutional conviction",
+      "Micro-cap float risks sharp reversals on profit-taking"
+    ],
+    "warnings": [
+      "\ud83d\udeab Volume 1.8x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +10.1% \u2014 manageable, catalyst not yet fully priced",
+      "\u2139\ufe0f SPY +0.2% \u2014 flat market, neutral",
+      "\u26a0\ufe0f Float 2.3M shares \u2014 very small float, high volatility both ways",
+      "\u2705 Up 4% from open \u2014 reasonable entry point",
+      "\u2705 -14% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 20,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 40
+    },
+    "headlines": [
+      "iFIT Names Marc Washington as President & CFO",
+      "Interactive Strength Inc. (TRNR) Announces Settlement With Sportstech Brands and Full Loan Repayment",
+      "Interactive Strength updates FAQs after loan recovery, legal settlement",
+      "BC-Most Active Stocks",
+      "Interactive Strength Inc. (TRNR) Touts Robust Revenue Growth on its Acquisition Target"
+    ],
+    "scored_at": "2026-06-17T06:45:58"
+  },
+  "ARBK": {
+    "score": 0,
+    "raw_score": 25,
+    "grade": "LOW",
+    "reason": "Nasdaq delisting threat overwhelms modest UK market activity gains.",
+    "sentiment": "SELL",
+    "hold_time": "AVOID",
+    "catalysts": [
+      "Nasdaq delisting hearing request",
+      "KR1 LSE listing competition",
+      "Recent \u00a325m market cap gain"
+    ],
+    "risks": [
+      "Nasdaq delisting imminent",
+      "Micro float (0.4M) dump risk"
+    ],
+    "warnings": [
+      "\ud83d\udeab Volume 0.1x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap -2.9% \u2014 manageable, catalyst not yet fully priced",
+      "\u2139\ufe0f SPY +0.2% \u2014 flat market, neutral",
+      "\ud83d\udeab Float 0.4M shares \u2014 extremely tiny, severe dump risk after spike",
+      "\u2705 +3% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 30,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 50
+    },
+    "headlines": [
+      "KR1 Stakes 'Blue-Chip' Ambition With London Stock Exchange Debut",
+      "Crypto Staking Company KR1 Plans to List on the London Stock Exchange: FT",
+      "Argo Blockchain (LON:ARB) adds UK\u00a325m to market cap in the past 7 days, though investors from three years ago are still ",
+      "European Equities Traded in the US as American Depositary Receipts Falling Thursday",
+      "Argo Blockchain is facing Nasdaq delisting, requests hearing"
+    ],
+    "scored_at": "2026-06-17T06:46:05"
+  },
+  "EOSE": {
+    "score": 52,
+    "raw_score": 72,
+    "grade": "MEDIUM",
+    "reason": "Production ramp, analyst upside call, but weak volume signals retail-only interest.",
+    "sentiment": "BUY",
+    "hold_time": "1-3 DAYS",
+    "catalysts": [
+      "New production site operational",
+      "36% analyst price target upside",
+      "Battery storage validation/framework"
+    ],
+    "risks": [
+      "Volume 0.9x average\u2014no institutional confirmation",
+      "Early-stage production ramp execution risk"
+    ],
+    "warnings": [
+      "\ud83d\udeab Volume 0.9x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +10.5% \u2014 manageable, catalyst not yet fully priced",
+      "\u2139\ufe0f SPY -0.1% \u2014 flat market, neutral",
+      "\u2705 Float 335M shares \u2014 adequate liquidity",
+      "\u2705 Up 5% from open \u2014 reasonable entry point",
+      "\u2705 +18% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 20
+    },
+    "headlines": [
+      "Eos Energy (EOSE) Surges 6.7% as New Site Kicks Off Production",
+      "Why Eos Energy Stock Is Soaring Today",
+      "Fluence Scores Independent Validation of Industry-Leading Battery Storage Reliability",
+      "Assessing Eos Energy Enterprises (EOSE) Valuation After New Frontier Power Battery Storage Framework",
+      "EOSE Stock Gains Premarket: Here's Why This Analyst Sees 36% Upside"
+    ],
+    "scored_at": "2026-06-17T07:40:45"
+  },
+  "RXT": {
+    "score": 52,
+    "raw_score": 72,
+    "grade": "MEDIUM",
+    "reason": "AMD partnership validates AI infrastructure play; job cuts signal cost discipline.",
+    "sentiment": "BUY",
+    "hold_time": "1-3 DAYS",
+    "catalysts": [
+      "30 MW AMD AI compute deal for regulated enterprises",
+      "Cost reduction via workforce optimization",
+      "AI data center infrastructure momentum"
+    ],
+    "risks": [
+      "Weak volume signals thin institutional conviction despite gap",
+      "Profit-taking pressure despite partner AMD's slide"
+    ],
+    "warnings": [
+      "\ud83d\udeab Volume 0.5x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +3.0% \u2014 manageable, catalyst not yet fully priced",
+      "\u2139\ufe0f SPY +0.2% \u2014 flat market, neutral",
+      "\u2705 Float 102M shares \u2014 adequate liquidity",
+      "\u2705 Up 19% from open \u2014 reasonable entry point",
+      "\u2705 +55% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 20
+    },
+    "headlines": [
+      "AMD deal sparks Rackspace stock surge as company cuts jobs",
+      "Why Rackspace Rallied Today",
+      "AMD and Rackspace Sign 30 MW AI Compute Deal for Regulated Enterprises",
+      "Why This AI Data Center Stock Is Surging on an AMD Partnership",
+      "Intel Tumbles 7% Despite BoA Double Upgrade, AMD Slides 6% as AI Infrastructure Deal Can\u2019t Stop Profit-Taking"
+    ],
+    "scored_at": "2026-06-17T06:47:20"
+  },
+  "ICCM": {
+    "score": 19,
+    "raw_score": 62,
+    "grade": "LOW",
+    "reason": "Strong earnings-driven rally with 200% surge, but profitability concerns and extended momentum.",
+    "sentiment": "VOLATILE",
+    "hold_time": "INTRADAY",
+    "catalysts": [
+      "Massive 200% rally on earnings catalyst",
+      "Robust Q1 revenue growth reported",
+      "Extreme volume conviction (1270x average)"
+    ],
+    "risks": [
+      "Q1 net loss despite revenue beat signals profitability issues",
+      "Momentum highly extended (152% in 5 days, large gap already captured)"
+    ],
+    "warnings": [
+      "\u2705 Volume 1269.9x average \u2014 very strong conviction",
+      "\u26a0\ufe0f Gap +99% \u2014 large gap, most upside already captured",
+      "\u26a0\ufe0f SPY -1.2% \u2014 market weakness, reduces momentum probability",
+      "\u2139\ufe0f Already up 50% from open \u2014 moderate move, some upside remains",
+      "\u26a0\ufe0f Up 152% in 5 days \u2014 strong momentum but getting extended"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 15,
+      "market": 10,
+      "float": 0,
+      "intraday_move": 8,
+      "multiday_run": 10,
+      "total": 43
+    },
+    "headlines": [
+      "ICCM Stock On Track For Best Day In Nearly 5 Years \u2014 What\u2019s Driving The 200% Rally?",
+      "Icecure Medical Ltd (ICCM) Q1 2026 Earnings Call Highlights: Robust Revenue Growth and ...",
+      "IceCure (ICCM) Q1 2026 Earnings Transcript",
+      "IceCure Medical Ltd. (ICCM) Reports Q1 Loss, Lags Revenue Estimates",
+      "The Oncology Institute, Inc. (TOI) Reports Q1 Loss, Beats Revenue Estimates"
+    ],
+    "scored_at": "2026-06-17T23:52:08"
+  },
+  "CLPT": {
+    "score": 57,
+    "raw_score": 72,
+    "grade": "MEDIUM",
+    "reason": "Strong FDA progress, record Q1 earnings, partnership validation drive momentum.",
+    "sentiment": "BUY",
+    "hold_time": "1-3 DAYS",
+    "catalysts": [
+      "FDA progress on UniQure therapy partnership",
+      "Record Q1 2026 revenue beat",
+      "Platform validation through strategic partnerships"
+    ],
+    "risks": [
+      "FDA regulatory delays or setbacks",
+      "Market weakness (SPY -1.2%) limits upside"
+    ],
+    "warnings": [
+      "\u2705 Volume 19.9x average \u2014 very strong conviction",
+      "\u2139\ufe0f Gap +36% \u2014 moderate gap, some room remains",
+      "\u26a0\ufe0f SPY -1.2% \u2014 market weakness, reduces momentum probability",
+      "\u2705 Up -7% from open \u2014 reasonable entry point",
+      "\u2705 +22% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 5,
+      "market": 10,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 15
+    },
+    "headlines": [
+      "ClearPoint Neuro Shares Jump as FDA Progress for UniQure Therapy Highlights Platform Value",
+      "How The ClearPoint Neuro (CLPT) Narrative Is Shifting On Partnerships Valuation And FDA Risks",
+      "ClearPoint Neuro Inc (CLPT) Q1 2026 Earnings Call Highlights: Record Revenue and Strategic Growth",
+      "ClearPoint Neuro Q1 Earnings Call Highlights",
+      "Compared to Estimates, ClearPoint Neuro (CLPT) Q1 Earnings: A Look at Key Metrics"
+    ],
+    "scored_at": "2026-06-17T23:52:24"
+  },
+  "MCRP": {
+    "score": 37,
+    "raw_score": 72,
+    "grade": "LOW",
+    "reason": "Multiple commercial deals and product launches offset by severe intraday selling pressure.",
+    "sentiment": "VOLATILE",
+    "hold_time": "INTRADAY",
+    "catalysts": [
+      "$9.3M AfricAI commercial agreement",
+      "Autonomous Logistics Platform reveal",
+      "IP67 Edge AI Unit with NVIDIA Orin launch"
+    ],
+    "risks": [
+      "Down 26% from open despite positive news; distribution likely",
+      "Small 11.9M float\u2014sharp reversal possible on profit-taking"
+    ],
+    "warnings": [
+      "\u2705 Volume 6.6x average \u2014 solid conviction",
+      "\u2705 Gap +13.0% \u2014 manageable, catalyst not yet fully priced",
+      "\u26a0\ufe0f SPY -1.2% \u2014 market weakness, reduces momentum probability",
+      "\u26a0\ufe0f Float 11.9M shares \u2014 small float, price can reverse sharply",
+      "\u26a0\ufe0f Down -26% from open \u2014 strong selling pressure today",
+      "\u2705 -14% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 0,
+      "market": 10,
+      "float": 10,
+      "intraday_move": 15,
+      "multiday_run": 0,
+      "total": 35
+    },
+    "headlines": [
+      "Micropolis AI Robotics (MCRP) Enters $9.3M Commercial Agreement with AfricAI",
+      "Micropolis announces official reveal of Autonomous Logistics Platform",
+      "EXCLUSIVE: Micropolis Launches IP67 Edge AI Unit With NVIDIA Orin SOC",
+      "Micropolis expands into Egypt, North Africa with agreement with AERXIO",
+      "\u2018RoboCops\u2019 may be headed to the US"
+    ],
+    "scored_at": "2026-06-17T23:53:00"
+  },
+  "VIVK": {
+    "score": 12,
+    "raw_score": 62,
+    "grade": "LOW",
+    "reason": "Strong strategic catalysts offset by severe intraday selling pressure and market headwinds.",
+    "sentiment": "VOLATILE",
+    "hold_time": "INTRADAY",
+    "catalysts": [
+      "Strategic processing center launch",
+      "$108M oil logistics deal expansion",
+      "Potential Olenox midstream acquisition"
+    ],
+    "risks": [
+      "Down 26% from open \u2014 profit-taking panic",
+      "Market weakness (SPY -1.2%) reducing support"
+    ],
+    "warnings": [
+      "\u2705 Volume 105.8x average \u2014 very strong conviction",
+      "\u2139\ufe0f Gap +33% \u2014 moderate gap, some room remains",
+      "\u26a0\ufe0f SPY -1.2% \u2014 market weakness, reduces momentum probability",
+      "\u26a0\ufe0f Float 3.2M shares \u2014 very small float, high volatility both ways",
+      "\u26a0\ufe0f Down -26% from open \u2014 strong selling pressure today",
+      "\u2705 -20% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 5,
+      "market": 10,
+      "float": 20,
+      "intraday_move": 15,
+      "multiday_run": 0,
+      "total": 50
+    },
+    "headlines": [
+      "EXCLUSIVE: Vivakor Launches Strategic Processing Center Venture",
+      "EXCLUSIVE: Vivakor Expands Logistics Footprint Via $108 Million Oil Deal",
+      "EXCLUSIVE: Olenox Looks To Acquire Vivakor's Midstream Assets",
+      "BC-Most Active Stocks",
+      "Top Premarket Gainers"
+    ],
+    "scored_at": "2026-06-17T23:53:07"
+  },
+  "QURE": {
+    "score": 53,
+    "raw_score": 78,
+    "grade": "MEDIUM",
+    "reason": "FDA reversal on AMT-130 gene therapy removes regulatory overhang, strong conviction volume.",
+    "sentiment": "BUY",
+    "hold_time": "1-3 DAYS",
+    "catalysts": [
+      "FDA reversal on AMT-130",
+      "Gene therapy program progress",
+      "20x average volume confirmation"
+    ],
+    "risks": [
+      "Large gap\u2014most upside already captured",
+      "Broader market weakness headwind"
+    ],
+    "warnings": [
+      "\u2705 Volume 20.4x average \u2014 very strong conviction",
+      "\u26a0\ufe0f Gap +61% \u2014 large gap, most upside already captured",
+      "\u26a0\ufe0f SPY -1.2% \u2014 market weakness, reduces momentum probability",
+      "\u2705 Float 54M shares \u2014 adequate liquidity",
+      "\u2705 Up 10% from open \u2014 reasonable entry point",
+      "\u2705 +80% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 15,
+      "market": 10,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 25
+    },
+    "headlines": [
+      "UniQure (QURE) Soars 78% on AMT-130 Progress",
+      "\ud83d\udd0e Under the Radar: uniQure Shares Surge After FDA\u2019s Reversal on Gene Therapy",
+      "Stocks Retreat as Fed Signals Possible Higher Interest Rates",
+      "Biotech Stocks Surge As UniQure 'Nail-Biting Journey' Comes To An End",
+      "UniQure Catapults Nearly 80% On A Gene Therapy Shock From The FDA"
+    ],
+    "scored_at": "2026-06-17T23:52:40"
+  },
+  "LNAI": {
+    "score": 17,
+    "raw_score": 62,
+    "grade": "LOW",
+    "reason": "Pre-market surge on earnings but gap already captured, market headwinds present.",
+    "sentiment": "VOLATILE",
+    "hold_time": "INTRADAY",
+    "catalysts": [
+      "100%+ pre-market gap surge",
+      "Fiscal Q2 earnings snapshot",
+      "5.4x average volume conviction"
+    ],
+    "risks": [
+      "67% gap leaves minimal upside; most gains front-loaded",
+      "3.3M float + market weakness = whipsaw volatility risk"
+    ],
+    "warnings": [
+      "\u2705 Volume 5.4x average \u2014 solid conviction",
+      "\u26a0\ufe0f Gap +67% \u2014 large gap, most upside already captured",
+      "\u26a0\ufe0f SPY -1.2% \u2014 market weakness, reduces momentum probability",
+      "\u26a0\ufe0f Float 3.3M shares \u2014 very small float, high volatility both ways",
+      "\u2705 Up -16% from open \u2014 reasonable entry point",
+      "\u2705 +77% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 15,
+      "market": 10,
+      "float": 20,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 45
+    },
+    "headlines": [
+      "Why Did LNAI Stock Soar Over 100% In Pre-Market Trading Today?",
+      "BC-Most Active Stocks",
+      "Lunai Bioworks: Fiscal Q2 Earnings Snapshot",
+      "Lunai Bioworks: Fiscal Q1 Earnings Snapshot"
+    ],
+    "scored_at": "2026-06-17T23:52:48"
+  },
+  "AZTR": {
+    "score": 0,
+    "raw_score": 45,
+    "grade": "LOW",
+    "reason": "Large gap already captured; strong volume but significant intraday selling pressure.",
+    "sentiment": "VOLATILE",
+    "hold_time": "AVOID",
+    "catalysts": [
+      "Significant intraday volume spike (765x average)",
+      "Large gap opening (+74%)",
+      "Healthcare sector positioning"
+    ],
+    "risks": [
+      "Down 34% from open; most upside captured, reversal risk high",
+      "SPY weakness (-1.2%) undermines momentum sustainability"
+    ],
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\u2705 Volume 765.3x average \u2014 very strong conviction",
+      "\u26a0\ufe0f Gap +74% \u2014 large gap, most upside already captured",
+      "\u26a0\ufe0f SPY -1.2% \u2014 market weakness, reduces momentum probability",
+      "\u26a0\ufe0f Down -34% from open \u2014 strong selling pressure today",
+      "\u2705 -15% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 0,
+      "gap": 15,
+      "market": 10,
+      "float": 0,
+      "intraday_move": 15,
+      "multiday_run": 0,
+      "total": 70
+    },
+    "headlines": [
+      "Wall Street Set to Open Higher Monday as Investors Look Ahead to a Week of Earnings Reports",
+      "Why Is Azitra (AZTR) Stock Soaring Today",
+      "Sector Update: Health Care Stocks Mixed Late Afternoon",
+      "Sector Update: Health Care Stocks Advance Wednesday Afternoon"
+    ],
+    "scored_at": "2026-06-17T16:00:32"
+  },
+  "NEOV": {
+    "score": 62,
+    "raw_score": 72,
+    "grade": "MEDIUM",
+    "reason": "Analyst coverage upgrade, insider buying, expansion narrative offset by losses.",
+    "sentiment": "BUY",
+    "hold_time": "1-3 DAYS",
+    "catalysts": [
+      "Needham analyst Buy rating initiates coverage",
+      "Executive VP insider buying 6.3% stake increase",
+      "Market expansion beyond residential energy storage"
+    ],
+    "risks": [
+      "Company loss-making, unproven profitability path",
+      "Broader market weakness (-1.2% SPY) may limit upside"
+    ],
+    "warnings": [
+      "\u2705 Volume 49.8x average \u2014 very strong conviction",
+      "\u2705 Gap +14.6% \u2014 manageable, catalyst not yet fully priced",
+      "\u26a0\ufe0f SPY -1.2% \u2014 market weakness, reduces momentum probability",
+      "\u2705 Float 37M shares \u2014 adequate liquidity",
+      "\u2705 Up 10% from open \u2014 reasonable entry point",
+      "\u2705 +9% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 0,
+      "market": 10,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 10
+    },
+    "headlines": [
+      "NeoVolta Shares Surge After Needham Launches Coverage With Buy Rating",
+      "Executive VP & Director of NeoVolta Steve Bond Buys 6.3% More Shares",
+      "NeoVolta Q3 Earnings Call Highlights",
+      "Market Sentiment Around Loss-Making NeoVolta Inc. (NASDAQ:NEOV)",
+      "How NeoVolta (NEOV) Is Expanding Beyond Residential Energy Storage"
+    ],
+    "scored_at": "2026-06-17T23:52:44"
+  },
+  "EHGO": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "No recent news \u2014 neutral.",
+    "sentiment": "HOLD",
+    "hold_time": "AVOID",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\u2705 Volume 2877.7x average \u2014 very strong conviction",
+      "\ud83d\udeab Gap +265% \u2014 extreme gap, nearly all upside already captured",
+      "\u26a0\ufe0f SPY -1.2% \u2014 market weakness, reduces momentum probability",
+      "\ud83d\udeab Float 1.2M shares \u2014 extremely tiny, severe dump risk after spike",
+      "\u26a0\ufe0f Down -40% from open \u2014 strong selling pressure today",
+      "\u26a0\ufe0f Up 116% in 5 days \u2014 strong momentum but getting extended"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 0,
+      "gap": 35,
+      "market": 10,
+      "float": 30,
+      "intraday_move": 15,
+      "multiday_run": 10,
+      "total": 130
+    },
+    "headlines": [],
+    "scored_at": "2026-06-17T20:06:45"
+  },
+  "CLWT": {
+    "score": 0,
+    "raw_score": 62,
+    "grade": "LOW",
+    "reason": "Norwegian partnership news drove surge, but massive gap and selling pressure limit upside.",
+    "sentiment": "VOLATILE",
+    "hold_time": "INTRADAY",
+    "catalysts": [
+      "Norwegian partnership announcement",
+      "4.5-year highs reached",
+      "Improving returns on capital"
+    ],
+    "risks": [
+      "105% gap fully priced in, catalyst exhausted",
+      "Down 35% from open shows strong profit-taking"
+    ],
+    "warnings": [
+      "\u2705 Volume 407.4x average \u2014 very strong conviction",
+      "\u26a0\ufe0f Gap +105% \u2014 huge gap, catalyst fully priced in",
+      "\u26a0\ufe0f SPY -1.2% \u2014 market weakness, reduces momentum probability",
+      "\u26a0\ufe0f Float 2.9M shares \u2014 very small float, high volatility both ways",
+      "\u26a0\ufe0f Down -35% from open \u2014 strong selling pressure today",
+      "\u2705 +20% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 25,
+      "market": 10,
+      "float": 20,
+      "intraday_move": 15,
+      "multiday_run": 0,
+      "total": 70
+    },
+    "headlines": [
+      "CLWT Stock Surges To 4.5 Year Highs - What Is Euro Tech\u2019s Norwegian Partnership About?",
+      "Returns On Capital Are Showing Encouraging Signs At Euro Tech Holdings (NASDAQ:CLWT)"
+    ],
+    "scored_at": "2026-06-17T23:52:37"
+  },
+  "UTSI": {
+    "score": 30,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: no healthy upstream",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u2705 Volume 2544.6x average \u2014 very strong conviction",
+      "\u2705 Gap +17.6% \u2014 manageable, catalyst not yet fully priced",
+      "\u2139\ufe0f SPY -0.0% \u2014 flat market, neutral",
+      "\u26a0\ufe0f Float 3.3M shares \u2014 very small float, high volatility both ways",
+      "\u2705 Up -12% from open \u2014 reasonable entry point",
+      "\u2705 +3% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 0,
+      "market": 0,
+      "float": 20,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 20
+    },
+    "headlines": [
+      "Will UTStarcom Holdings (NASDAQ:UTSI) Spend Its Cash Wisely?",
+      "UTStarcom Holdings First Half 2025 Earnings: US$0.41 loss per share (vs US$0.22 loss in 1H 2024)",
+      "UTStarcom Holdings (NASDAQ:UTSI) Is In A Good Position To Deliver On Growth Plans"
+    ],
+    "scored_at": "2026-06-17T06:58:58"
+  },
+  "YMAT": {
+    "score": 0,
+    "raw_score": 25,
+    "grade": "LOW",
+    "reason": "Stock crashed 64.6% despite intraday gains; headline contradicts momentum.",
+    "sentiment": "SELL",
+    "hold_time": "AVOID",
+    "catalysts": [
+      "Intraday volatility spike (288.6x volume)",
+      "Small float amplifies swings"
+    ],
+    "risks": [
+      "66% gap already priced in; downside reversal likely",
+      "64.6% loss signals fundamental deterioration or failed event"
+    ],
+    "warnings": [
+      "\u2705 Volume 288.6x average \u2014 very strong conviction",
+      "\u26a0\ufe0f Gap +66% \u2014 large gap, most upside already captured",
+      "\u26a0\ufe0f SPY -1.2% \u2014 market weakness, reduces momentum probability",
+      "\u26a0\ufe0f Float 2.9M shares \u2014 very small float, high volatility both ways",
+      "\u2705 Up 16% from open \u2014 reasonable entry point",
+      "\u2705 +7% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 15,
+      "market": 10,
+      "float": 20,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 45
+    },
+    "headlines": [
+      "Top Midday Gainers",
+      "12 Consumer Discretionary Stocks Moving In Wednesday's Intraday Session",
+      "J-Star (YMAT) Lost 64.6%. Here\u2019s Why"
+    ],
+    "scored_at": "2026-06-17T23:53:04"
+  },
+  "CREG": {
+    "score": 0,
+    "raw_score": 35,
+    "grade": "LOW",
+    "reason": "Parabolic 895% run suggests distribution phase; geopolitical uncertainty adding downside pressure.",
+    "sentiment": "SELL",
+    "hold_time": "AVOID",
+    "catalysts": [
+      "VIX spike from failed peace negotiations",
+      "Stock in most-active list (technical attention)",
+      "Gap +7.7% from prior close"
+    ],
+    "risks": [
+      "Parabolic 895% 5-day run into distribution/reversal",
+      "Micro-cap 2.3M float vulnerable to sharp drops on negative macro"
+    ],
+    "warnings": [
+      "\u23f0 Mid-morning entry (11\u20131 PM) \u2014 momentum may be fading",
+      "\u26a0\ufe0f Volume 3.0x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +7.7% \u2014 manageable, catalyst not yet fully priced",
+      "\u2139\ufe0f SPY +0.1% \u2014 flat market, neutral",
+      "\u26a0\ufe0f Float 2.3M shares \u2014 very small float, high volatility both ways",
+      "\u2705 Up -2% from open \u2014 reasonable entry point",
+      "\ud83d\udeab Up 895% in 5 days \u2014 parabolic run, distribution phase likely"
+    ],
+    "penalties": {
+      "timing": 5,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 20,
+      "intraday_move": 0,
+      "multiday_run": 30,
+      "total": 63
+    },
+    "headlines": [
+      "The VIX Sharply Reverses and Points Back Towards 30 After Failed Peace Negotiations",
+      "BC-Most Active Stocks"
+    ],
+    "scored_at": "2026-06-17T09:25:32"
+  },
+  "ALOT": {
+    "score": 45,
+    "raw_score": 75,
+    "grade": "MEDIUM",
+    "reason": "PE takeover announcement at $272M plus strong Q1 aerospace earnings drive bullish sentiment.",
+    "sentiment": "BUY",
+    "hold_time": "1-3 DAYS",
+    "catalysts": [
+      "Private equity takeover at $272M",
+      "Aerospace unit revenue strength",
+      "Q1 earnings beat"
+    ],
+    "risks": [
+      "Small float 5.4M\u2014sharp reversal risk",
+      "71% gap means upside may be captured"
+    ],
+    "warnings": [
+      "\u23f0 Mid-morning entry (11\u20131 PM) \u2014 momentum may be fading",
+      "\u2705 Volume 15.5x average \u2014 very strong conviction",
+      "\u26a0\ufe0f Gap +71% \u2014 large gap, most upside already captured",
+      "\u2139\ufe0f SPY +0.1% \u2014 flat market, neutral",
+      "\u26a0\ufe0f Float 5.4M shares \u2014 small float, price can reverse sharply",
+      "\u2705 Up -1% from open \u2014 reasonable entry point",
+      "\u2705 +78% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 5,
+      "volume": 0,
+      "gap": 15,
+      "market": 0,
+      "float": 10,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 30
+    },
+    "headlines": [
+      "AstroNova to Be Taken Private by PE Firm in $272 Million Deal",
+      "AstroNova Swings to Q1 Earnings on Aerospace Unit Strength",
+      "AstroNova Inc (ALOT) Q1 2027 Earnings Call Highlights: Strong Aerospace Sales Propel Revenue Growth",
+      "AstroNova (ALOT) Q1 2027 Earnings Transcript",
+      "AstroNova, Inc. Q1 2027 Earnings Call Summary"
+    ],
+    "scored_at": "2026-06-17T09:25:35"
+  },
+  "SPRO": {
+    "score": 10,
+    "raw_score": 35,
+    "grade": "LOW",
+    "reason": "Penny stock mentions lack specificity; heavy selling pressure despite volume spike.",
+    "sentiment": "SELL",
+    "hold_time": "AVOID",
+    "catalysts": [
+      "Volume spike 10.7x average",
+      "Included in penny stock roundups",
+      "Gap up +3.6%"
+    ],
+    "risks": [
+      "Down 26% intraday; strong selling exhausts early buyers",
+      "Penny stock chatter lacks fundamental catalyst; short squeeze risk"
+    ],
+    "warnings": [
+      "\u2705 Volume 10.7x average \u2014 very strong conviction",
+      "\u2705 Gap +3.6% \u2014 manageable, catalyst not yet fully priced",
+      "\u26a0\ufe0f SPY -1.2% \u2014 market weakness, reduces momentum probability",
+      "\u26a0\ufe0f Down -26% from open \u2014 strong selling pressure today",
+      "\u2705 -17% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 0,
+      "market": 10,
+      "float": 0,
+      "intraday_move": 15,
+      "multiday_run": 0,
+      "total": 25
+    },
+    "headlines": [
+      "Promising Penny Stocks To Consider In May 2026",
+      "Inventiva Builds Up Leadership Team Ahead of Potential Commercialization",
+      "Uncovering 3 Penny Stocks With Market Caps Under $700M",
+      "Airgain And 2 Other Promising Penny Stocks",
+      "3 Promising Penny Stocks With Market Caps Up To $300M"
+    ],
+    "scored_at": "2026-06-17T23:52:20"
+  },
+  "EZGO": {
+    "score": 62,
+    "raw_score": 72,
+    "grade": "MEDIUM",
+    "reason": "Real asset acquisition signals operational expansion; manufacturing facility ownership reduces overhead risk.",
+    "sentiment": "BUY",
+    "hold_time": "1-3 DAYS",
+    "catalysts": [
+      "Manufacturing facility ownership secured",
+      "Operational scale expansion in China",
+      "84.5x volume conviction"
+    ],
+    "risks": [
+      "Macro weakness (SPY -1.2%)",
+      "Unproven facility productivity impact"
+    ],
+    "warnings": [
+      "\u2705 Volume 84.5x average \u2014 very strong conviction",
+      "\u2705 Gap +9.4% \u2014 manageable, catalyst not yet fully priced",
+      "\u26a0\ufe0f SPY -1.2% \u2014 market weakness, reduces momentum probability",
+      "\u2705 Up 17% from open \u2014 reasonable entry point",
+      "\u2705 +1% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 0,
+      "market": 10,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 10
+    },
+    "headlines": [
+      "EZGO Tech (EZGO) Secures Ownership Certificate for 36,547-Square-Meter Manufacturing Facility in China",
+      "BC-Most Active Stocks"
+    ],
+    "scored_at": "2026-06-17T23:53:11"
+  },
+  "CIIT": {
+    "score": 0,
+    "raw_score": 35,
+    "grade": "LOW",
+    "reason": "Most active listing with 31% gap, but extreme downtrend and micro-float suggests dump risk.",
+    "sentiment": "AVOID",
+    "hold_time": "AVOID",
+    "catalysts": [
+      "31% gap up from prior close",
+      "6.2x average volume spike",
+      "Most active stock listing"
+    ],
+    "risks": [
+      "1.3M float \u2014 severe dump/squeeze dump risk",
+      "Down 61% in 5 days \u2014 strong downtrend, momentum likely exhausted"
+    ],
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\u2705 Volume 6.2x average \u2014 solid conviction",
+      "\u2139\ufe0f Gap +31% \u2014 moderate gap, some room remains",
+      "\u26a0\ufe0f SPY -1.2% \u2014 market weakness, reduces momentum probability",
+      "\ud83d\udeab Float 1.3M shares \u2014 extremely tiny, severe dump risk after spike",
+      "\u2705 Up 10% from open \u2014 reasonable entry point",
+      "\u26a0\ufe0f Down -61% in 5 days \u2014 in a downtrend"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 0,
+      "gap": 5,
+      "market": 10,
+      "float": 30,
+      "intraday_move": 0,
+      "multiday_run": 15,
+      "total": 90
+    },
+    "headlines": [
+      "BC-Most Active Stocks"
+    ],
+    "scored_at": "2026-06-17T20:06:49"
+  },
+  "ELTX": {
+    "score": 0,
+    "raw_score": 25,
+    "grade": "LOW",
+    "reason": "Pancreatic cancer data disappointment drives worst day ever.",
+    "sentiment": "SELL",
+    "hold_time": "AVOID",
+    "catalysts": [
+      "Negative clinical trial data",
+      "Worst trading day on record",
+      "Heavy volume conviction selling"
+    ],
+    "risks": [
+      "Downtrend continuation (-67% in 5 days)",
+      "Small float amplifies reversal risk"
+    ],
+    "warnings": [
+      "\u2705 Volume 14.9x average \u2014 very strong conviction",
+      "\u2705 Gap +14.3% \u2014 manageable, catalyst not yet fully priced",
+      "\u26a0\ufe0f SPY -1.2% \u2014 market weakness, reduces momentum probability",
+      "\u26a0\ufe0f Float 13.2M shares \u2014 small float, price can reverse sharply",
+      "\u2139\ufe0f Already up 49% from open \u2014 moderate move, some upside remains",
+      "\u26a0\ufe0f Down -67% in 5 days \u2014 in a downtrend"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 0,
+      "market": 10,
+      "float": 10,
+      "intraday_move": 8,
+      "multiday_run": 15,
+      "total": 43
+    },
+    "headlines": [
+      "This Monthly Dividend Powerhouse Is Trading at a Bargain-Bin Valuation",
+      "Stocks Settle Sharply Higher as US-Iran Peace Deal Spurs Optimism",
+      "Sector Update: Healthcare Stocks Softer Late Afternoon",
+      "ELTX Stock Heads For Worst Day Ever \u2014 Elicio Therapeutics' Pancreatic Cancer Data Disappoints",
+      "Top Midday Decliners"
+    ],
+    "scored_at": "2026-06-17T23:52:33"
+  },
+  "GPUS": {
+    "score": 36,
+    "raw_score": 72,
+    "grade": "LOW",
+    "reason": "Strong AI pivot and major deal, but valuation concerns and extended momentum limit upside.",
+    "sentiment": "BUY",
+    "hold_time": "1-3 DAYS",
+    "catalysts": [
+      "Billion-dollar deal announcement",
+      "$2.5B Michigan AI campus opportunity",
+      "Bitcoin miner to AI pivot transition"
+    ],
+    "risks": [
+      "Stock already extended +135% in 5 days",
+      "Fully valued after humanoid robot production milestone"
+    ],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.1x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +15.4% \u2014 manageable, catalyst not yet fully priced",
+      "\u26a0\ufe0f SPY -1.2% \u2014 market weakness, reduces momentum probability",
+      "\u2705 Float 460M shares \u2014 adequate liquidity",
+      "\u2139\ufe0f Already up 32% from open \u2014 moderate move, some upside remains",
+      "\u26a0\ufe0f Up 135% in 5 days \u2014 strong momentum but getting extended"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 10,
+      "float": 0,
+      "intraday_move": 8,
+      "multiday_run": 10,
+      "total": 36
+    },
+    "headlines": [
+      "AI stock jumps over 157% amid billion-dollar deal",
+      "Hyperscale Data (GPUS) Stock Looks Fully Valued After Humanoid Robot Production Starts",
+      "Another Bitcoin Miner Is Pivoting Fully To AI: Hyperscale Data Sees $2.5 Billion Opportunity In Michigan Campus",
+      "GPUS Stock Dips After Hyperscale Data Halts Dilution For $5M Buyback \u2013 Retail Rejoices",
+      "Smaller Bitcoin Treasuries Add 603 BTC as Strategy Pauses Buying"
+    ],
+    "scored_at": "2026-06-17T23:52:56"
+  }
+}

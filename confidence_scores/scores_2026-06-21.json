@@ -1,0 +1,3784 @@
+{
+  "QS": {
+    "score": 20,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\u2705 Volume 6.4x average \u2014 solid conviction",
+      "\u2705 Gap +12.3% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up 5% from open \u2014 reasonable entry point",
+      "\u2705 +11% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 0,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 30
+    },
+    "headlines": [
+      "QuantumScape (QS) Is Up 13.4% After Honda Joins Multi-Year Solid-State Battery Research Program",
+      "QuantumScape (QS) And Honda Enter Multi Year Solid State Battery Research Deal",
+      "Stock Market Today, June 18: QuantumScape Jumps After Teaming Up With Honda on Solid-State Battery Research Agreement",
+      "QS Stock Alert: QuantumScape Strikes a Solid-State Battery Deal With Honda",
+      "QuantumScape Stock Jumps on Honda Solid-State Battery Agreement"
+    ],
+    "scored_at": "2026-06-21T20:59:44"
+  },
+  "EXFY": {
+    "score": 20,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\u2705 Volume 17.8x average \u2014 very strong conviction",
+      "\u2705 Gap +5.0% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 60M shares \u2014 adequate liquidity",
+      "\u2705 Up 27% from open \u2014 reasonable entry point",
+      "\u2705 +22% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 0,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 30
+    },
+    "headlines": [
+      "Expensify (EXFY) Stock Could Be 39% Overvalued After Its MCP AI Launch",
+      "Does Expensify\u2019s (EXFY) New AI MCP Reveal a Deeper Superapp Ambition or a Focus Shift?",
+      "June 2026 Penny Stocks To Watch For Potential Growth",
+      "Is Expensify, Inc. (EXFY) Strengthening Its Expense Ecosystem Through New VAT Reclaim Partnership?",
+      "3 Promising Penny Stocks With Market Caps Over $70M"
+    ],
+    "scored_at": "2026-06-21T20:59:51"
+  },
+  "BFLY": {
+    "score": 15,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\u2705 Volume 10.6x average \u2014 very strong conviction",
+      "\u2139\ufe0f Gap +26% \u2014 moderate gap, some room remains",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up 23% from open \u2014 reasonable entry point",
+      "\u2705 +57% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 0,
+      "gap": 5,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 35
+    },
+    "headlines": [
+      "Butterfly Network (BFLY) Soars 55.9%: Is Further Upside Left in the Stock?",
+      "BFLY Stock Hits Four-Year High \u2013 What Is Butterfly Network\u2019s Connection With AI Startup Midjourney?",
+      "Butterfly Network Shares Jump as Midjourney Unveils Imaging Platform Built on Ultrasound-on-Chip Technology (BFLY)",
+      "Butterfly Network TD Cowen Call Puts Volatile Growth Story In Focus",
+      "Is American Well (AMWL) Stock Outpacing Its Medical Peers This Year?"
+    ],
+    "scored_at": "2026-06-21T20:59:54"
+  },
+  "SPRO": {
+    "score": 12,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\u26a0\ufe0f Volume 2.0x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +19.0% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up -9% from open \u2014 reasonable entry point",
+      "\u2705 -16% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 38
+    },
+    "headlines": [
+      "GSK, Spero Win FDA Nod For First-Ever Oral Carbapenem Antibiotic For Complicated UTIs",
+      "Spero Shares Jump After FDA Clears First Oral Carbapenem Antibiotic for U.S. Market (SPRO)",
+      "Promising Penny Stocks To Consider In May 2026",
+      "Inventiva Builds Up Leadership Team Ahead of Potential Commercialization",
+      "Uncovering 3 Penny Stocks With Market Caps Under $700M"
+    ],
+    "scored_at": "2026-06-21T20:59:58"
+  },
+  "SLDB": {
+    "score": 50,
+    "raw_score": 50,
+    "grade": "MEDIUM",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u2705 Volume 7.0x average \u2014 solid conviction",
+      "\u2705 Gap +3.7% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up 10% from open \u2014 reasonable entry point",
+      "\u2705 +15% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 0
+    },
+    "headlines": [
+      "Sarepta's Elevidys Showing Signs of Stabilization as siRNA Pipeline Gains Importance, RBC Says",
+      "Where Will Solid Biosciences Inc (SLDB) Stock Be in the Next 12 Months?",
+      "Solid Biosciences says interim results reinforce confidence in SGT-003 potential",
+      "Stock Market Today, March 11: Oracle Surges as Markets Weigh Geopolitical Risks",
+      "Solid Biosciences Highlights FDA Path for SGT-003 DMD Study, Shares Early Friedreich\u2019s Ataxia Update"
+    ],
+    "scored_at": "2026-06-21T21:00:01"
+  },
+  "MGTX": {
+    "score": 42,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 3.9x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +3.1% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up 5% from open \u2014 reasonable entry point",
+      "\u2705 +18% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 8
+    },
+    "headlines": [
+      "Can MeiraGTx Holdings PLC (MGTX) Stock Double? Cash Runway Offers a Hint",
+      "Here's What Analysts Are Forecasting For MeiraGTx Holdings plc (NASDAQ:MGTX) After Its First-Quarter Results",
+      "MeiraGTx Holdings PLC (MGTX) Reports Q1 Loss, Lags Revenue Estimates",
+      "Will Alector (ALEC) Report Negative Q1 Earnings? What You Should Know",
+      "Enanta Pharmaceuticals (ENTA) Moves 5.3% Higher: Will This Strength Last?"
+    ],
+    "scored_at": "2026-06-21T21:00:04"
+  },
+  "ENHA": {
+    "score": 50,
+    "raw_score": 50,
+    "grade": "MEDIUM",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u2705 Volume 5.2x average \u2014 solid conviction",
+      "\u2705 Gap -0.8% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up 12% from open \u2014 reasonable entry point",
+      "\u2705 +14% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 0
+    },
+    "headlines": [
+      "Enhanced Group (ENHA) Secures $50M in Strategic Equity Financing",
+      "Enhanced Raises $50M to Fuel Next Phase, Backed by Major Investors",
+      "Enhanced Group (ENHA) Partners with Rezolve AI to Build Telehealth Platform",
+      "The Dealmaking 3: NBA Ratings, World Cup Logistics, Enhanced Games Gamble",
+      "Enhanced Games Crashes 70% After 'Optimized' Olympians Flop"
+    ],
+    "scored_at": "2026-06-21T21:00:07"
+  },
+  "SWBI": {
+    "score": 42,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 4.9x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +15.1% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up 2% from open \u2014 reasonable entry point",
+      "\u2705 +10% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 8
+    },
+    "headlines": [
+      "Smith & Wesson Brands (SWBI) Stock Could Be 65% Undervalued After Strong Results",
+      "Smith & Wesson (SWBI) Is Up 8.9% After Strong Q4 Earnings And Dividend Confirmation \u2013 What's Changed?",
+      "Stocks to Watch Recap: Intel, Accenture, Apple, SpaceX",
+      "Why Is Smith & Wesson (SWBI) Stock Rocketing Higher Today",
+      "Top Midday Gainers"
+    ],
+    "scored_at": "2026-06-21T21:00:11"
+  },
+  "LEU": {
+    "score": 42,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 3.0x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +6.6% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 18M shares \u2014 adequate liquidity",
+      "\u2705 Up 6% from open \u2014 reasonable entry point",
+      "\u2705 +21% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 8
+    },
+    "headlines": [
+      "OKLO, Centrus sign fuel agreement in Piketon, positioning southern Ohio as an advanced nuclear energy hub",
+      "Oklo Locks In Domestic Nuclear Fuel Supply for Its Ohio Gigawatt Campus",
+      "Oklo and Centrus Forge Nuclear Fuel Deal for Ohio Campus",
+      "Centrus Energy (LEU) Soars 12.4%: Is Further Upside Left in the Stock?",
+      "Nuclear Stocks Oklo, Centrus Jump After Signing Uranium Deal"
+    ],
+    "scored_at": "2026-06-21T21:00:14"
+  },
+  "UUUU": {
+    "score": 42,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 4.3x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +17.1% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up -8% from open \u2014 reasonable entry point",
+      "\u2705 +10% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 8
+    },
+    "headlines": [
+      "Why Energy Fuels (TSX:EFR) Is Up 11.3% After Securing a US$725 Million Government Loan Commitment",
+      "Energy Fuels (TSX:EFR) Stock After 215% One-Year Gain Is There Still Upside?",
+      "Energy Fuels (TSX:EFR) Stock Could Be 43.7% Undervalued After $725 Million Financing Commitment",
+      "Energy Fuels Stock Jumps After Landing $725 Million Conditional Commitment From U.S. Office of Strategic Capital",
+      "UUUU Gets $725M Conditional Loan: Can It Unlock Its Next Growth Phase?"
+    ],
+    "scored_at": "2026-06-21T21:00:18"
+  },
+  "FRMI": {
+    "score": 30,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.6x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +5.5% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 263M shares \u2014 adequate liquidity",
+      "\u2705 Up 4% from open \u2014 reasonable entry point",
+      "\u2705 +37% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 20
+    },
+    "headlines": [
+      "Sector Update: Energy Stocks Fall Late Afternoon",
+      "Fermi (FRMI) Climbs 9.9% Further on Lingering OpenAI Buzz",
+      "Fermi (FRMI) Jumps 5.3% Further on OpenAI Buzz",
+      "Fermi (FRMI) Powers 22.6% After Earning This AI Giant\u2019s Backing",
+      "Fermi shares surge on report OpenAI may be eyeing major capacity deal"
+    ],
+    "scored_at": "2026-06-21T21:00:21"
+  },
+  "BIRD": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.1x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +17.3% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u26a0\ufe0f Float 5.8M shares \u2014 small float, price can reverse sharply",
+      "\u2705 Up -8% from open \u2014 reasonable entry point",
+      "\u2705 +54% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 46.6% ($4.730/$7.510) \u2014 extremely wide, instant ~23% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 10,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 70
+    },
+    "headlines": [
+      "Allbirds exposes a new test for the AI trade",
+      "The CEO of Allbirds\u2019 new AI biz has a plan. Now she needs a \u201cbrand-new team\u201d",
+      "The Week in Numbers: SpaceX's colossal climb, Pizza Hut's price tag",
+      "BIRD Stock Surges as Allbirds Rebrands to Smartbird in AI Pivot",
+      "Former Allbirds CEO Joe Vernachio Joins Sorel as President"
+    ],
+    "scored_at": "2026-06-21T21:00:25"
+  },
+  "GCTS": {
+    "score": 42,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.8x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap -0.7% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 67M shares \u2014 adequate liquidity",
+      "\u2705 Up 20% from open \u2014 reasonable entry point",
+      "\u2705 +24% over 5 days \u2014 reasonable momentum",
+      "\u2705 Bid-ask spread 0.9% \u2014 tight, good liquidity"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 8
+    },
+    "headlines": [
+      "GCT Semiconductor (GCTS): The Best Tech Stock with Huge Upside Potential",
+      "Micron, Intel, SanDisk Hogged May\u2019s Chip Spotlight \u2014 But These 3 Smaller Stocks Crushed Them",
+      "GCT Semiconductor (GCTS) Is Up 85.2% After 5G Chipset Sales Surge And Satellite Deal - What's Changed",
+      "A Look At GCT Semiconductor Holding (GCTS) Valuation After 5G Growth And Satellite Agreement News",
+      "GCT Semiconductor Holding, Inc. Q1 2026 Earnings Call Summary"
+    ],
+    "scored_at": "2026-06-21T21:00:28"
+  },
+  "ALEC": {
+    "score": 2,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.1x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +1.3% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 94M shares \u2014 adequate liquidity",
+      "\u2705 Up 11% from open \u2014 reasonable entry point",
+      "\u2705 +11% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 44.0% ($1.260/$2.030) \u2014 extremely wide, instant ~22% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 48
+    },
+    "headlines": [
+      "Alector (ALEC) Stock Faces Mixed Analyst Target Changes On Tau Therapy Readthrough",
+      "How The Alector (ALEC) Investment Story Is Shifting With Tau Readthroughs And BBB Shuttle Focus",
+      "Alector (ALEC) Reports Q1 Loss, Lags Revenue Estimates",
+      "Will Alector (ALEC) Report Negative Q1 Earnings? What You Should Know",
+      "Alkermes (ALKS) Reports Q1 Loss, Beats Revenue Estimates"
+    ],
+    "scored_at": "2026-06-21T21:00:31"
+  },
+  "AMBQ": {
+    "score": 30,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 4.0x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +6.7% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 18M shares \u2014 adequate liquidity",
+      "\u2705 Up 7% from open \u2014 reasonable entry point",
+      "\u2705 +9% over 5 days \u2014 reasonable momentum",
+      "\u26a0\ufe0f Bid-ask spread 4.4% ($91.000/$95.000) \u2014 wide spread, expect slippage"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 12,
+      "total": 20
+    },
+    "headlines": [
+      "Are Computer and Technology Stocks Lagging  Amphenol (APH) This Year?",
+      "Ambiq Atomiq and Apollo5 Could Drive AMBQ's Next Growth Wave",
+      "Should Investors Buy Ambiq Micro After Its Big Stock Rally?",
+      "Ambiq Micro Edge AI Growth Story Hinges on Ultra-Low-Power Chips",
+      "Is Keysight Technologies (KEYS) Outperforming Other Computer and Technology Stocks This Year?"
+    ],
+    "scored_at": "2026-06-21T21:00:34"
+  },
+  "NBIS": {
+    "score": 2,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.0x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +6.2% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 210M shares \u2014 adequate liquidity",
+      "\u2705 Up -4% from open \u2014 reasonable entry point",
+      "\u2705 +29% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 14.9% ($244.790/$287.610) \u2014 extremely wide, instant ~7% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 48
+    },
+    "headlines": [
+      "Nebius Group (NasdaqGS:NBIS) Lands $2 Billion From Nvidia As Avride Moves With Uber",
+      "The Nasdaq-100 Is Getting 5 New Members. Here's the List.",
+      "Why Nebius Group (NBIS) Is Scaling UK AI Cloud Capacity to Support Its Compute Growth Story",
+      "How CRWV's New MLPerf Records Boost Customer Adoption & Market Share",
+      "Nebius Is Up 210% This Year. Here's Why There's Still Room for More Upside in 2026."
+    ],
+    "scored_at": "2026-06-21T21:00:37"
+  },
+  "MRVL": {
+    "score": 30,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 4.9x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +5.5% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 872M shares \u2014 adequate liquidity",
+      "\u2705 Up 2% from open \u2014 reasonable entry point",
+      "\u2705 +11% over 5 days \u2014 reasonable momentum",
+      "\u26a0\ufe0f Bid-ask spread 4.8% ($296.510/$311.330) \u2014 wide spread, expect slippage"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 12,
+      "total": 20
+    },
+    "headlines": [
+      "MRVL, INTC, MU Stocks Hit 52-Week Highs Last Week: What Fueled The Surge?",
+      "The Next $1 Trillion AI Winner May Already Be Hiding Inside Nvidia's Supply Chain",
+      "Marvell (MRVL) Unveils 102.4 Tbps Switch As Photonic Shipments Pass 5 Million",
+      "Why Does Donald Trump Like Marvell Technology (MRVL)?",
+      "Move Over Marvell, Here Are the Next 2 $1 Trillion Semiconductor Stocks"
+    ],
+    "scored_at": "2026-06-21T21:00:40"
+  },
+  "QNT": {
+    "score": 42,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.1x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +1.1% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 282M shares \u2014 adequate liquidity",
+      "\u2705 Up 10% from open \u2014 reasonable entry point",
+      "\u2705 +24% over 5 days \u2014 reasonable momentum",
+      "\u2705 Bid-ask spread -0.4% \u2014 tight, good liquidity"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 8
+    },
+    "headlines": [
+      "HON Stock In Focus as Honeywell's Aerospace Spinoff Receives Final Approval",
+      "Quantum Computing Looks Like Nvidia in 2019. This Could Be the Generational Buy of the Decade.",
+      "Assessing Quantinuum (QNT) Valuation After Recent Share Price Weakness And Steep Price To Book Premium",
+      "You Love Quantum. You Just Don\u2019t Want to Buy Quantum.",
+      "Jim Cramer on Quantinuum: \u201cThis Is a Very Unprofitable Venture Right Now\u201d"
+    ],
+    "scored_at": "2026-06-21T21:00:42"
+  },
+  "GLW": {
+    "score": 42,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.1x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +4.0% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 790M shares \u2014 adequate liquidity",
+      "\u2705 Up 7% from open \u2014 reasonable entry point",
+      "\u2705 +10% over 5 days \u2014 reasonable momentum",
+      "\u2705 Bid-ask spread 0.9% \u2014 tight, good liquidity"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 8
+    },
+    "headlines": [
+      "Latest News In AI Chips - MEXC Expands Access To Tokenized Stock Trading Globally",
+      "Xanadu Quantum Technologies Limited (XNDU) Declares New Industry Benchmarks in Photonic Chip Packaging",
+      "Corning Incorporated (GLW) CEO\u2019s Take on AI Boom",
+      "Wendell Weeks\u2019 Research Spending Has Paid Off for Corning Customers and Investors",
+      "Stock Market Today: Nasdaq, Russell 2000 Pace Rebound; SpaceX Slumps 24% Off Its Peak"
+    ],
+    "scored_at": "2026-06-21T21:00:45"
+  },
+  "ALAB": {
+    "score": 2,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 4.2x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +2.7% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 154M shares \u2014 adequate liquidity",
+      "\u2705 Up 8% from open \u2014 reasonable entry point",
+      "\u2705 +13% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 14.2% ($386.400/$445.680) \u2014 extremely wide, instant ~7% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 48
+    },
+    "headlines": [
+      "Astera Labs (ALAB) Stock Could Be 70.3% Overvalued After Nasdaq 100 Addition",
+      "3 Stocks to Buy Now Before Wall Street Catches On",
+      "Astera Labs, Inc. (ALAB) Surges 11.3%: Is This an Indication of Further Gains?",
+      "The Nasdaq-100 Is Getting 5 New Members. Here's the List.",
+      "ALAB Rides on Strong Aries and Taurus Demand: A Sign for More Upside?"
+    ],
+    "scored_at": "2026-06-21T21:00:48"
+  },
+  "PENG": {
+    "score": 2,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.3x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +6.3% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 49M shares \u2014 adequate liquidity",
+      "\u2705 Up 6% from open \u2014 reasonable entry point",
+      "\u2705 +4% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 48.0% ($48.390/$80.650) \u2014 extremely wide, instant ~24% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 48
+    },
+    "headlines": [
+      "Is Penguin Solutions, Inc. (PENG) A Good Stock To Buy Now?",
+      "Entegris, Penguin Solutions, and Skyworks Solutions Shares Plummet, What You Need To Know",
+      "3 Russell 2000 Stocks We Find Risky",
+      "Penguin Solutions Rides AI Factory Momentum While Valuation Risks Mount",
+      "Penguin Solutions, onsemi, and Photronics Shares Skyrocket, What You Need To Know"
+    ],
+    "scored_at": "2026-06-21T21:00:51"
+  },
+  "MEI": {
+    "score": 30,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 4.3x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +3.0% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 34M shares \u2014 adequate liquidity",
+      "\u2705 Up 18% from open \u2014 reasonable entry point",
+      "\u2705 +23% over 5 days \u2014 reasonable momentum",
+      "\u26a0\ufe0f Bid-ask spread 4.5% ($14.120/$14.750) \u2014 wide spread, expect slippage"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 12,
+      "total": 20
+    },
+    "headlines": [
+      "Is Methode Electronics (MEI) Using Its Dividend To Reinforce Confidence Amid Earnings Pressure?",
+      "How To Earn $500 A Month From Methode Electronics Stock Ahead Of Q4 Earnings",
+      "Methode Electronics (MEI) Stock Could Be 6.5% Undervalued Before Fiscal 2026 Results",
+      "Methode (MEI) Stock Jumps 21.2%: Will It Continue to Soar?",
+      "1 Small-Cap Stock for Long-Term Investors and 2 That Underwhelm"
+    ],
+    "scored_at": "2026-06-21T21:00:54"
+  },
+  "TDUP": {
+    "score": 2,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.4x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +2.6% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 102M shares \u2014 adequate liquidity",
+      "\u2705 Up 10% from open \u2014 reasonable entry point",
+      "\u2705 +21% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 44.4% ($4.340/$7.010) \u2014 extremely wide, instant ~22% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 48
+    },
+    "headlines": [
+      "ThredUp and Stitch Fix Stocks Trade Up, What You Need To Know",
+      "ThredUp CEO targets eBay in push to become resale 'super app'",
+      "3 Russell 2000 Stocks with Open Questions",
+      "ThredUp, Zillow, and Deckers Shares Skyrocket, What You Need To Know",
+      "With Direct Listing, ThredUp is Letting the Seller Call the Shots"
+    ],
+    "scored_at": "2026-06-21T21:00:57"
+  },
+  "SRFM": {
+    "score": 42,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.0x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +2.7% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 83M shares \u2014 adequate liquidity",
+      "\u2705 Up 3% from open \u2014 reasonable entry point",
+      "\u2705 +5% over 5 days \u2014 reasonable momentum",
+      "\u2705 Bid-ask spread 0.9% \u2014 tight, good liquidity"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 8
+    },
+    "headlines": [
+      "How Surf Air Mobility (SRFM) Story Is Shifting As Price Targets Fall And Guidance Holds",
+      "Surf Air Mobility Q1 Earnings Call Highlights",
+      "Surf Air Mobility Inc. Q1 2026 Earnings Call Summary",
+      "Surf Air Mobility Inc (SRFM) Q1 2026 Earnings Call Highlights: Strong Revenue Growth and ...",
+      "Surf Air Mobility Inc. (SRFM) Reports Q1 Loss, Tops Revenue Estimates"
+    ],
+    "scored_at": "2026-06-21T21:01:00"
+  },
+  "HAIN": {
+    "score": 10,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u2705 Volume 6.8x average \u2014 solid conviction",
+      "\u2705 Gap +1.7% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 72M shares \u2014 adequate liquidity",
+      "\u2705 Up 5% from open \u2014 reasonable entry point",
+      "\u2705 -3% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 48.1% ($0.464/$0.755) \u2014 extremely wide, instant ~24% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 40
+    },
+    "headlines": [
+      "3 Value Stocks We Approach with Caution",
+      "Why Is Hain Celestial (HAIN) Down 18.6% Since Last Earnings Report?",
+      "Shelf-Stable Food Stocks Q1 Highlights: Hain Celestial (NASDAQ:HAIN)",
+      "2 Profitable Stocks to Target This Week and 1 That Underwhelm",
+      "5 Revealing Analyst Questions From Hain Celestial\u2019s Q1 Earnings Call"
+    ],
+    "scored_at": "2026-06-21T21:01:03"
+  },
+  "AOSL": {
+    "score": 2,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 4.8x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +5.5% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 25M shares \u2014 adequate liquidity",
+      "\u2705 Up 5% from open \u2014 reasonable entry point",
+      "\u2705 +11% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 50.3% ($34.730/$58.880) \u2014 extremely wide, instant ~25% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 48
+    },
+    "headlines": [
+      "Alpha and Omega (AOSL) Surges 11.3%: Is This an Indication of Further Gains?",
+      "Is Alpha and Omega Semiconductor Limited (AOSL) A Good Stock To Buy Now?",
+      "Assessing Alpha And Omega Semiconductor (AOSL) Valuation After New AI Power Management Launches",
+      "Alpha & Omega Semiconductors (AOSL) Completes Sale of Interests in China-based Joint Venture",
+      "Why Alpha And Omega Semiconductor Shares Are Surging Today?"
+    ],
+    "scored_at": "2026-06-21T21:01:06"
+  },
+  "WNC": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.7x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +3.0% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 37M shares \u2014 adequate liquidity",
+      "\u2705 Up 2% from open \u2014 reasonable entry point",
+      "\u2705 +27% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 39.2% ($7.350/$11.800) \u2014 extremely wide, instant ~20% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 60
+    },
+    "headlines": [
+      "Wabash stock soars as analyst cites management bullishness",
+      "Why Is Wabash (WNC) Stock Soaring Today",
+      "Stocks Mixed Ahead of FOMC Meeting Results",
+      "Stocks Supported by Chip Stock Strength and Strong US Retail Sales",
+      "1 Surging  Stock Worth Your Attention and 2 That Underwhelm"
+    ],
+    "scored_at": "2026-06-21T21:01:09"
+  },
+  "WOLF": {
+    "score": 30,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.3x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +5.1% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 24M shares \u2014 adequate liquidity",
+      "\u2705 Up 12% from open \u2014 reasonable entry point",
+      "\u2705 +26% over 5 days \u2014 reasonable momentum",
+      "\u2705 Bid-ask spread 0.3% \u2014 tight, good liquidity"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 20
+    },
+    "headlines": [
+      "The AI Arms Race Isn\u2019t About Technology \u2013 It\u2019s About Electricity",
+      "Energy Expert: Electric Vehicles Are the \u2018Keystone Species\u2019 of the Next Megatrend. Will Tesla\u2019s Stock See Massive Gains?",
+      "Wolfspeed (WOLF) Jumps 8% After Steep Fall",
+      "Is GE (GE) Quietly Rewiring Its Aerospace Identity Through Advanced Power and Nuclear Bets?",
+      "Wolfspeed (WOLF) Soars 13.8% on AI Sector Rally"
+    ],
+    "scored_at": "2026-06-21T21:01:12"
+  },
+  "ACMR": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.7x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +6.3% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 58M shares \u2014 adequate liquidity",
+      "\u2705 Up 7% from open \u2014 reasonable entry point",
+      "\u2705 +20% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 46.8% ($77.750/$129.150) \u2014 extremely wide, instant ~23% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 60
+    },
+    "headlines": [
+      "ACM Research, Inc. (ACMR) Is a Trending Stock: Facts to Know Before Betting on It",
+      "ACM Research, Inc. (ACMR) Surpasses Market Returns: Some Facts Worth Knowing",
+      "3 Growth Stocks With High Insider Ownership And 29% Revenue Growth",
+      "Investors Heavily Search ACM Research, Inc. (ACMR): Here is What You Need to Know",
+      "ACM Research (ACMR) Is Up 6.3% After Hong Kong Secondary Listing Plan - What's Changed"
+    ],
+    "scored_at": "2026-06-21T21:01:15"
+  },
+  "BE": {
+    "score": 30,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.6x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +4.4% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 279M shares \u2014 adequate liquidity",
+      "\u2705 Up 11% from open \u2014 reasonable entry point",
+      "\u2705 +32% over 5 days \u2014 reasonable momentum",
+      "\u2705 Bid-ask spread 0.2% \u2014 tight, good liquidity"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 20
+    },
+    "headlines": [
+      "Bloom Energy Soared After a New AI Power Report. Is the Fuel Cell Stock a Buy?",
+      "Is Bloom Energy (BE) The Best Energy Stock in Trump\u2019s Latest Portfolio?",
+      "US Stock Market Today: S&P 500 Futures Rise As Higher For Longer Rate Jitters Linger",
+      "Can Bloom Energy Continue to Benefit From Onsite Power Generation?",
+      "Dow Jones Futures Rise After Warsh's Fed Hits Stocks; SpaceX Falls As Robinhood Jumps"
+    ],
+    "scored_at": "2026-06-21T21:01:18"
+  },
+  "EQPT": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.9x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +7.1% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 113M shares \u2014 adequate liquidity",
+      "\u2705 Up 5% from open \u2014 reasonable entry point",
+      "\u2705 +35% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 30.7% ($18.910/$27.000) \u2014 extremely wide, instant ~15% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 60
+    },
+    "headlines": [
+      "EquipmentShare (EQPT) Announces $1.05B Senior Secured Notes Offering",
+      "Jim Cramer Explains Why He Is \u201cInclined to Stick\u201d With EquipmentShare",
+      "Top Growth Companies With Insider Ownership In June 2026",
+      "Should You Invest in EquipmentShare.com (EQPT)?",
+      "Assessing EquipmentShare.com (EQPT) Valuation After Recent Share Price Weakness"
+    ],
+    "scored_at": "2026-06-21T21:01:22"
+  },
+  "ARXS": {
+    "score": 50,
+    "raw_score": 50,
+    "grade": "MEDIUM",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u2705 Volume 9.4x average \u2014 solid conviction",
+      "\u2705 Gap -0.1% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 67M shares \u2014 adequate liquidity",
+      "\u2705 Up 8% from open \u2014 reasonable entry point",
+      "\u2705 +5% over 5 days \u2014 reasonable momentum",
+      "\u2705 Bid-ask spread 0.8% \u2014 tight, good liquidity"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 0
+    },
+    "headlines": [
+      "Dear Future Applied Aerospace & Defense Stock Investors, Mark Your Calendars for June 3",
+      "Assessing Arxis (ARXS) Valuation After A Sharp Short Term Share Price Rally",
+      "Arxis Q1 Earnings Call Highlights",
+      "Multiple Analysts Initiate This Aerospace IPO At Buy Rating",
+      "Newly public aerospace firm Arxis attracts bullish calls across Wall Street"
+    ],
+    "scored_at": "2026-06-21T21:01:25"
+  },
+  "ENPH": {
+    "score": 17,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.2x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +5.5% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 128M shares \u2014 adequate liquidity",
+      "\u2705 Up 4% from open \u2014 reasonable entry point",
+      "\u2705 -5% over 5 days \u2014 reasonable momentum",
+      "\u26a0\ufe0f Bid-ask spread 9.2% ($49.750/$54.560) \u2014 very wide, high slippage risk"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 25,
+      "total": 33
+    },
+    "headlines": [
+      "Enphase Energy (ENPH) Stock Could Be 14.3% Overvalued After Barclays Upgrade",
+      "Enphase Energy (ENPH) Launches Its Most Powerful Microinverter And Adds Former NVIDIA Executive",
+      "Enphase Energy, Inc. (ENPH) Is a Trending Stock: Facts to Know Before Betting on It",
+      "Enphase Stock Rises on AI Data Center Upgrade",
+      "SpaceX initiated, Salesforce upgraded: Wall Street's top analyst calls"
+    ],
+    "scored_at": "2026-06-21T21:01:27"
+  },
+  "PLUG": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.2x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +3.0% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 1331M shares \u2014 adequate liquidity",
+      "\u2705 Up 5% from open \u2014 reasonable entry point",
+      "\u2705 +1% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 27.0% ($2.450/$3.220) \u2014 extremely wide, instant ~14% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 60
+    },
+    "headlines": [
+      "How Investors Are Reacting To Plug Power (PLUG) Liquidity Moves And Tax Credit Monetization",
+      "Plug Power (PLUG) Sells Tax Credits As Hydrogen Contracts Start To Add Up",
+      "Is Plug Power Inc. (PLUG) A Good Stock To Buy Now?",
+      "KLA (KLAC) Moves 8.7% Higher: Will This Strength Last?",
+      "Plug Power Stock\u2019s Turnaround Is Starting to Look Real"
+    ],
+    "scored_at": "2026-06-21T21:01:30"
+  },
+  "ARM": {
+    "score": 2,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.5x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +5.1% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 143M shares \u2014 adequate liquidity",
+      "\u2705 Up -0% from open \u2014 reasonable entry point",
+      "\u2705 +28% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 26.5% ($323.650/$439.990) \u2014 extremely wide, instant ~13% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 48
+    },
+    "headlines": [
+      "Why Bernstein Just Raised Its Price Target on Arm Stock by Nearly 70%",
+      "The 25 Biggest U.S. IPOs of All Time",
+      "Stocks Supported as Geopolitical Risks Recede",
+      "Advanced Micro Devices vs. Arm Holdings: Which AI CPU Stock Is the Better Buy?",
+      "Stocks Rally Before the Open on U.S.-Iran Peace Deal"
+    ],
+    "scored_at": "2026-06-21T21:01:33"
+  },
+  "CEVA": {
+    "score": 2,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.6x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +4.9% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 25M shares \u2014 adequate liquidity",
+      "\u2705 Up 5% from open \u2014 reasonable entry point",
+      "\u2705 +9% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 49.7% ($35.820/$60.510) \u2014 extremely wide, instant ~25% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 48
+    },
+    "headlines": [
+      "Ceva (CEVA) Surges 10.7%: Is This an Indication of Further Gains?",
+      "Datadog upgraded, Accenture downgraded: Wall Street's top analyst calls",
+      "The AI Double-Tap That Lit Up Cadence",
+      "Is Ceva, Inc. (CEVA) Outperforming Other Computer and Technology Stocks This Year?",
+      "How The CEVA (CEVA) Story Is Shifting With Edge AI Royalties And New Valuation Assumptions"
+    ],
+    "scored_at": "2026-06-21T21:01:37"
+  },
+  "KEEL": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.5x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +5.2% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 578M shares \u2014 adequate liquidity",
+      "\u2705 Up 0% from open \u2014 reasonable entry point",
+      "\u2705 +14% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 38.5% ($4.180/$6.600) \u2014 extremely wide, instant ~19% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 60
+    },
+    "headlines": [
+      "Why Is KEEL Stock Jumping Over 5% In Overnight Trading?",
+      "Keel Infrastructure Corp (KEEL) Soars 5.4%: Is Further Upside Left in the Stock?",
+      "Will KEEL's Near-Term Lease Execution Demonstrate Its Worth?",
+      "Keel Infrastructure (KEEL) Climbs, Rides Renewed AI Optimism",
+      "Keel Infrastructure Raises US$458m As AI Data Center Pivot Accelerates"
+    ],
+    "scored_at": "2026-06-21T21:01:40"
+  },
+  "IMOS": {
+    "score": 2,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.0x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +8.8% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 28M shares \u2014 adequate liquidity",
+      "\u2705 Up 3% from open \u2014 reasonable entry point",
+      "\u2705 +4% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 51.4% ($47.420/$81.650) \u2014 extremely wide, instant ~26% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 48
+    },
+    "headlines": [
+      "ChipMOS (IMOS) Unveils Dividends, Shares Soar 38% in 1 Week",
+      "ChipMOS TECHNOLOGIES Inc (IMOS) Q4 2025 Earnings Call Highlights: Record Revenue and Strategic ...",
+      "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Friday Amid Jobs Report Release",
+      "ChipMOS TECHNOLOGIES Inc (IMOS) Q3 2025 Earnings Call Highlights: Record Revenue and Strategic ...",
+      "3 Asian Dividend Stocks Yielding Up To 7.7%"
+    ],
+    "scored_at": "2026-06-21T21:01:43"
+  },
+  "DIOD": {
+    "score": 42,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 4.3x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +4.1% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 45M shares \u2014 adequate liquidity",
+      "\u2705 Up 6% from open \u2014 reasonable entry point",
+      "\u2705 +12% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 8
+    },
+    "headlines": [
+      "Can AXTI Capitalize on the Optical Networking Upgrade Cycle?",
+      "Is Diodes Incorporated (DIOD) A Good Stock To Buy Now?",
+      "Assessing Diodes (DIOD) Valuation After Strong Recent Share Price Momentum",
+      "Diodes (DIOD) Is a Great Choice for 'Trend' Investors, Here's Why",
+      "Diodes Surges 148% in a Year: Reason to Buy the Stock Now?"
+    ],
+    "scored_at": "2026-06-21T21:01:46"
+  },
+  "ALXO": {
+    "score": 42,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 3.1x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap -0.7% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up 7% from open \u2014 reasonable entry point",
+      "\u2705 +1% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 8
+    },
+    "headlines": [
+      "ALX Oncology Targets Key Readouts to Advance CD47, EGFR Cancer Drug Programs",
+      "ALX Oncology (ALXO) Q1 2026 Earnings Transcript",
+      "Is ALX Oncology Holdings (ALXO) Outperforming Other Medical Stocks This Year?",
+      "ALX Oncology Holdings Inc. Q1 2026 Earnings Call Summary",
+      "ALX Oncology Q1 Earnings Call Highlights"
+    ],
+    "scored_at": "2026-06-21T21:01:49"
+  },
+  "GMRS": {
+    "score": 50,
+    "raw_score": 50,
+    "grade": "MEDIUM",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u2705 Volume 6.3x average \u2014 solid conviction",
+      "\u2705 Gap +2.5% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up 7% from open \u2014 reasonable entry point",
+      "\u2705 +3% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 0
+    },
+    "headlines": [
+      "GMR Solutions Faces Margin Expansion Opportunities Amid Tough Backdrop, Morgan Stanley Says",
+      "GMR Solutions Credit Upgrades Highlight Debt Reduction And Valuation Upside"
+    ],
+    "scored_at": "2026-06-21T21:01:54"
+  },
+  "OUST": {
+    "score": 42,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.1x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +4.0% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up 11% from open \u2014 reasonable entry point",
+      "\u2705 +18% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 8
+    },
+    "headlines": [
+      "Ouster (OUST) Soars 14.4%: Is Further Upside Left in the Stock?",
+      "OUST-Benchmark Manufacturing Deal for REV8: Is It Worth the Hype?",
+      "AEVA vs. OUST: Which LiDAR Stock Is Worth Buying Right Now?",
+      "Benchmark Electronics Lidar Expansion Meets Rich Valuation And Strong Momentum",
+      "OUST Stock Surges Premarket \u2013 Ouster COO Calls Benchmark The \u2018Natural Fit\u2019 To Scale New Color Lidar Sensors"
+    ],
+    "scored_at": "2026-06-21T21:01:57"
+  },
+  "OWLT": {
+    "score": 42,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.4x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +3.6% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up 4% from open \u2014 reasonable entry point",
+      "\u2705 +9% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 8
+    },
+    "headlines": [
+      "Owlet (OWLT) Moves 7.3% Higher: Will This Strength Last?",
+      "Owlet Q1 Earnings Call Highlights",
+      "Here\u2019s Why Owlet (OWLT) Crashed 60% in Q1",
+      "Owlet CEO Kurt Workman Dives into Takeaways from Firm\u2019s Q1 Earnings Report",
+      "Analyst Estimates: Here's What Brokers Think Of Owlet, Inc. (NYSE:OWLT) After Its First-Quarter Report"
+    ],
+    "scored_at": "2026-06-21T21:02:01"
+  },
+  "WBI": {
+    "score": 50,
+    "raw_score": 50,
+    "grade": "MEDIUM",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u2705 Volume 7.0x average \u2014 solid conviction",
+      "\u2705 Gap -0.4% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up 8% from open \u2014 reasonable entry point",
+      "\u2705 +9% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 0
+    },
+    "headlines": [
+      "IPO Stock Of The Week: WaterBridge Surges Past Buy Point And Into New Highs",
+      "Are Options Traders Betting on a Big Move in WaterBridge Infrastructure Stock?",
+      "WaterBridge Stock Is Up 55% Since IPO. One Fund Bought Up $12 Million More Last Quarter",
+      "CAZ Investments Makes Bold Move with 1.9M Share Buy in Blue Owl Tech Finance",
+      "Is WaterBridge Stock a Buy After Ranger Investment Raised Its Stake by 345,000 Shares?"
+    ],
+    "scored_at": "2026-06-21T21:02:04"
+  },
+  "ULCC": {
+    "score": 30,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 0.7x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +4.7% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up 6% from open \u2014 reasonable entry point",
+      "\u2705 +19% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 20
+    },
+    "headlines": [
+      "Royal Caribbean and Frontier Shares Skyrocket, What You Need To Know",
+      "Frontier Group Holdings (ULCC) Stock Valuation Check After Sharp Rebound And Mixed Analyst Targets",
+      "Figs, Frontier, and Matthews Shares Are Soaring, What You Need To Know",
+      "1 Cash-Burning Stock for Long-Term Investors and 2 We Ignore",
+      "Consumer Discretionary - Travel and Vacation Providers Stocks Q1 In Review: Frontier (NASDAQ:ULCC) Vs Peers"
+    ],
+    "scored_at": "2026-06-21T21:02:09"
+  },
+  "CRWV": {
+    "score": 42,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.1x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +3.2% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up -1% from open \u2014 reasonable entry point",
+      "\u2705 +23% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 8
+    },
+    "headlines": [
+      "CoreWeave is Joining the Nasdaq-100. Is the Stock a Buy?",
+      "Jim Cramer Highlights Oracle (ORCL)\u2019s Heavy Debt Load",
+      "Jim Cramer: CoreWeave\u2019s Backlog \u2018May Be Much Greater\u2019 Than Wall Street Thinks",
+      "The Nasdaq-100 Is Getting 5 New Members. Here's the List.",
+      "How CRWV's New MLPerf Records Boost Customer Adoption & Market Share"
+    ],
+    "scored_at": "2026-06-21T21:02:12"
+  },
+  "TE": {
+    "score": 30,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.8x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +2.5% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 195M shares \u2014 adequate liquidity",
+      "\u2705 Up 0% from open \u2014 reasonable entry point",
+      "\u2705 +10% over 5 days \u2014 reasonable momentum",
+      "\u2705 Bid-ask spread 0.4% \u2014 tight, good liquidity"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 20
+    },
+    "headlines": [
+      "SEDG Rides on Growing Demand for Integrated Solar & Storage Solutions",
+      "Lyft upgraded, Leidos downgraded: Wall Street's top analyst calls",
+      "Zacks Investment Ideas feature highlights: Prologis and T1 Energy",
+      "Why Warsh's Debut Could Surprise the Doves - and Two Rate-Sensitive Stocks Poised to Benefit",
+      "Is T1 Energy Inc. (TE) A Good Stock To Buy Now?"
+    ],
+    "scored_at": "2026-06-21T21:02:16"
+  },
+  "SMR": {
+    "score": 30,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.9x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +2.2% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 339M shares \u2014 adequate liquidity",
+      "\u2705 Up 11% from open \u2014 reasonable entry point",
+      "\u2705 +23% over 5 days \u2014 reasonable momentum",
+      "\u2705 Bid-ask spread 0.3% \u2014 tight, good liquidity"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 20
+    },
+    "headlines": [
+      "In 10 Years, Will You Wish You'd Bought NuScale Power Stock Right Now?",
+      "This is My Favorite Nuclear Energy Stock to Capitalize on the AI Power Boom",
+      "AI\u2019s Power Problem Is Turning Nuclear Stocks Into a Bigger Market Story",
+      "Is NuScale Power\u2019s (SMR) New UVA Wise E2 Center Quietly Shaping Its Commercialization Path?",
+      "Should You Buy NuScale While It's Below $15?"
+    ],
+    "scored_at": "2026-06-21T21:02:19"
+  },
+  "JELD": {
+    "score": 17,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.1x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +0.6% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 85M shares \u2014 adequate liquidity",
+      "\u2705 Up 6% from open \u2014 reasonable entry point",
+      "\u2705 -1% over 5 days \u2014 reasonable momentum",
+      "\u26a0\ufe0f Bid-ask spread 7.3% ($1.650/$1.780) \u2014 very wide, high slippage risk"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 25,
+      "total": 33
+    },
+    "headlines": [
+      "Owens Corning and JELD-WEN Stocks Trade Up, What You Need To Know",
+      "JELD-WEN and Gibraltar Stocks Trade Up, What You Need To Know",
+      "3 Overrated  Stocks We Approach with Caution",
+      "3 Reasons JELD is Risky and 1 Stock to Buy Instead",
+      "Builders FirstSource and JELD-WEN Shares Plummet, What You Need To Know"
+    ],
+    "scored_at": "2026-06-21T21:02:22"
+  },
+  "AMC": {
+    "score": 30,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.6x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap -0.4% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 563M shares \u2014 adequate liquidity",
+      "\u2705 Up 7% from open \u2014 reasonable entry point",
+      "\u2705 +24% over 5 days \u2014 reasonable momentum",
+      "\u2705 Bid-ask spread 0.4% \u2014 tight, good liquidity"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 20
+    },
+    "headlines": [
+      "AMC Entertainment (AMC) Is Up 24.1% After Record May Attendance And $150 Million Equity Sale - Has The Bull Case Changed",
+      "AMC Entertainment Holdings (AMC) Stock Could Be 31% Overvalued After Attendance Rebound And $150 Million Raise",
+      "AMC (AMC) Stock Sees Modest Fair Value Lift As Box Office Trends Improve",
+      "Stock Market Today, June 18: AMC Rallies After Record May Attendance Drives Trading Momentum",
+      "AMC stock traders ignoring warning signs send shares surging"
+    ],
+    "scored_at": "2026-06-21T21:02:25"
+  },
+  "PLAB": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.5x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +6.1% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 57M shares \u2014 adequate liquidity",
+      "\u2705 Up 2% from open \u2014 reasonable entry point",
+      "\u2705 +9% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 51.6% ($24.230/$41.580) \u2014 extremely wide, instant ~26% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 60
+    },
+    "headlines": [
+      "3 Semiconductor Stocks We\u2019re Skeptical Of",
+      "Entegris, Monolithic Power Systems, and Photronics Shares Are Soaring, What You Need To Know",
+      "Q1 Earnings Highlights: Photronics (NASDAQ:PLAB) Vs The Rest Of The Semiconductor Manufacturing Stocks",
+      "FormFactor, Semtech, and Photronics Shares Plummet, What You Need To Know",
+      "3 Cash-Heavy Stocks We Keep Off Our Radar"
+    ],
+    "scored_at": "2026-06-21T21:02:28"
+  },
+  "CIFR": {
+    "score": 5,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.7x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +5.5% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 337M shares \u2014 adequate liquidity",
+      "\u2705 Up 5% from open \u2014 reasonable entry point",
+      "\u2705 +29% over 5 days \u2014 reasonable momentum",
+      "\u26a0\ufe0f Bid-ask spread 8.5% ($26.720/$29.190) \u2014 very wide, high slippage risk"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 25,
+      "total": 45
+    },
+    "headlines": [
+      "Is Cipher Digital Inc. (CIFR) A Good Stock To Buy Now?",
+      "Bitcoin Miners Face Roughly $50B Funding Gap In The Race To Build AI Infrastructure, VanEck Says",
+      "The Smartest Way to Play the AI Boom in 2026",
+      "Cipher Digital hires former ERCOT director Bill Blevins to lead grid strategy",
+      "Cipher Digital (CIFR) Mimics Market Rally as US-Iran Tensions Subside"
+    ],
+    "scored_at": "2026-06-21T21:02:31"
+  },
+  "HIMS": {
+    "score": 30,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.5x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +2.2% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 211M shares \u2014 adequate liquidity",
+      "\u2705 Up 9% from open \u2014 reasonable entry point",
+      "\u2705 +23% over 5 days \u2014 reasonable momentum",
+      "\u2705 Bid-ask spread 0.5% \u2014 tight, good liquidity"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 20
+    },
+    "headlines": [
+      "Hims & Hers Health, Inc. (HIMS) Is a Trending Stock: Facts to Know Before Betting on It",
+      "Living Longer Is Big Business. These Stocks Will Benefit.",
+      "Hims & Hers Rallies With a July FDA Decision Looming",
+      "Hims & Hers Health, Inc. (HIMS) Ascends While Market Falls: Some Facts to Note",
+      "HIMS Stock Gained Nearly 6% On Wednesday \u2014 Barclays Sees Breakout Potential After Novo Partnership"
+    ],
+    "scored_at": "2026-06-21T21:02:33"
+  },
+  "ICHR": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.6x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +7.6% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 34M shares \u2014 adequate liquidity",
+      "\u2705 Up 2% from open \u2014 reasonable entry point",
+      "\u2705 +17% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 51.9% ($70.720/$121.850) \u2014 extremely wide, instant ~26% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 60
+    },
+    "headlines": [
+      "Ichor Holdings (ICHR) Stock Valuation After Sector-Driven Semiconductor Equipment Rally",
+      "What Does Ichor CEO's Sale of Over 13,000 Company Shares Mean for Investors?",
+      "Director Trims Ichor Holdings \u2014 the Cycle Bet Is What Matters Now",
+      "Are You Looking for a Top Momentum Pick? Why Ichor Holdings (ICHR) is a Great Choice",
+      "Ichor Holdings (ICHR) is a Great Momentum Stock: Should You Buy?"
+    ],
+    "scored_at": "2026-06-21T21:02:37"
+  },
+  "ENTG": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.7x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +4.3% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 152M shares \u2014 adequate liquidity",
+      "\u2705 Up 8% from open \u2014 reasonable entry point",
+      "\u2705 +23% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 10.3% ($169.230/$187.690) \u2014 extremely wide, instant ~5% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 60
+    },
+    "headlines": [
+      "Q1 Earnings Highs And Lows: Entegris (NASDAQ:ENTG) Vs The Rest Of The Semiconductor Manufacturing Stocks",
+      "Entegris (ENTG) Soars 13.6%: Is Further Upside Left in the Stock?",
+      "Entegris, Monolithic Power Systems, and Photronics Shares Are Soaring, What You Need To Know",
+      "Entegris, Penguin Solutions, and Skyworks Solutions Shares Plummet, What You Need To Know",
+      "Decoding LRCX Stock's Premium Valuation"
+    ],
+    "scored_at": "2026-06-21T21:02:39"
+  },
+  "NKTX": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.1x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +2.7% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 60M shares \u2014 adequate liquidity",
+      "\u2705 Up 1% from open \u2014 reasonable entry point",
+      "\u2705 +4% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 47.2% ($2.060/$3.410) \u2014 extremely wide, instant ~24% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 60
+    },
+    "headlines": [
+      "Here's Why We're Not Too Worried About Nkarta's (NASDAQ:NKTX) Cash Burn Situation",
+      "NKTX Stock Up on Upbeat Regulatory Update on Lead Autoimmune Program",
+      "Stock Market Today, Jan. 21: ImmunityBio Rises Again As Short-Sellers Face Losses",
+      "We Think Nkarta (NASDAQ:NKTX) Needs To Drive Business Growth Carefully",
+      "Will Nkarta (NASDAQ:NKTX) Spend Its Cash Wisely?"
+    ],
+    "scored_at": "2026-06-21T21:02:42"
+  },
+  "FVRR": {
+    "score": 38,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u2705 Volume 6.1x average \u2014 solid conviction",
+      "\u2705 Gap +4.6% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 30M shares \u2014 adequate liquidity",
+      "\u2705 Up 3% from open \u2014 reasonable entry point",
+      "\u2705 +5% over 5 days \u2014 reasonable momentum",
+      "\u26a0\ufe0f Bid-ask spread 3.6% ($10.400/$10.770) \u2014 wide spread, expect slippage"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 12,
+      "total": 12
+    },
+    "headlines": [
+      "The Bull Case For Fiverr (FVRR) Could Change Following Forecast Earnings Declines And Valuation Discount - Learn Why",
+      "Fiverr International (FVRR) Stock Could Be 76% Undervalued After Share Price Weakness",
+      "Here's Why Fiverr International (FVRR) Fell More Than Broader Market",
+      "Must-Watch Stocks to Make the Most of the Gig Economy's Popularity",
+      "Fiverr International (FVRR) Stock Slides as Market Rises: Facts to Know Before You Trade"
+    ],
+    "scored_at": "2026-06-21T21:02:45"
+  },
+  "CHRN": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.9x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +4.3% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\ud83d\udeab Float 0.1M shares \u2014 extremely tiny, severe dump risk after spike",
+      "\u2705 Up 8% from open \u2014 reasonable entry point",
+      "\u2705 +34% over 5 days \u2014 reasonable momentum",
+      "\u26a0\ufe0f Bid-ask spread 3.5% ($23.180/$24.000) \u2014 wide spread, expect slippage"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 30,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 12,
+      "total": 62
+    },
+    "headlines": [
+      "ChronoScale (CHRN) Stock Valuation After Sharp 1 Year Surge And Rich P/S Multiple"
+    ],
+    "scored_at": "2026-06-21T21:02:48"
+  },
+  "MPWR": {
+    "score": 17,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.2x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +5.6% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 47M shares \u2014 adequate liquidity",
+      "\u2705 Up 2% from open \u2014 reasonable entry point",
+      "\u2705 -2% over 5 days \u2014 reasonable momentum",
+      "\u26a0\ufe0f Bid-ask spread 6.5% ($1436.170/$1537.880) \u2014 very wide, high slippage risk"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 25,
+      "total": 33
+    },
+    "headlines": [
+      "3 Market-Beating Stocks with Competitive Advantages",
+      "Monolithic (MPWR) Soars 8.0%: Is Further Upside Left in the Stock?",
+      "Entegris, Monolithic Power Systems, and Photronics Shares Are Soaring, What You Need To Know",
+      "US Stock Market Today: S&P 500 Futures Slip As Factory Data Signals Cooling Economy",
+      "Oppenheimer Picks Alphabet, Dumps Meta in Highest-Conviction Stock Picks"
+    ],
+    "scored_at": "2026-06-21T21:02:51"
+  },
+  "CBRS": {
+    "score": 20,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.5x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +3.0% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u26a0\ufe0f Float 8.7M shares \u2014 small float, price can reverse sharply",
+      "\u2705 Up 7% from open \u2014 reasonable entry point",
+      "\u2705 +4% over 5 days \u2014 reasonable momentum",
+      "\u2705 Bid-ask spread 0.9% \u2014 tight, good liquidity"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 10,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 30
+    },
+    "headlines": [
+      "Cerebras vs. SpaceX: Which Is the Better AI IPO Stock to Buy and Hold for the Next 10 Years?",
+      "CBRS Gears Up to Report Q1 Earnings: What's in Store for the Stock?",
+      "Latest News In AI Chips - MEXC Expands Access To Tokenized Stock Trading Globally",
+      "Cerebras Post-IPO: Buy, Hold, or Sell?",
+      "Cerebras Stock Is a Cautionary Tale for SpaceX Investors"
+    ],
+    "scored_at": "2026-06-21T21:02:54"
+  },
+  "LSCC": {
+    "score": 2,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.1x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +4.8% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 136M shares \u2014 adequate liquidity",
+      "\u2705 Up 5% from open \u2014 reasonable entry point",
+      "\u2705 +8% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 11.3% ($144.140/$161.570) \u2014 extremely wide, instant ~6% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 48
+    },
+    "headlines": [
+      "2 Cash-Heavy Stocks with Exciting Potential and 1 We Find Risky",
+      "Power Integrations, Lattice Semiconductor, and onsemi Stocks Trade Up, What You Need To Know",
+      "1 Cash-Producing Stock Worth Your Attention and 2 Facing Headwinds",
+      "Can AXTI Capitalize on the Optical Networking Upgrade Cycle?",
+      "Is Lattice Semiconductor (LSCC) Outperforming Other Computer and Technology Stocks This Year?"
+    ],
+    "scored_at": "2026-06-21T21:02:56"
+  },
+  "SPWH": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 2.0x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +2.7% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 34M shares \u2014 adequate liquidity",
+      "\u2705 Up 5% from open \u2014 reasonable entry point",
+      "\u2705 +9% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 50.6% ($0.986/$1.680) \u2014 extremely wide, instant ~25% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 60
+    },
+    "headlines": [
+      "Sportsman's Warehouse Holdings Inc (SPWH) Q1 2026 Earnings Call Highlights: Navigating Growth ...",
+      "Sportsman's Warehouse Holdings, Inc. Q1 2026 Earnings Call Summary",
+      "Sportsman's Warehouse Q1 Earnings Call Highlights",
+      "Sportsman's Warehouse\u2019s (NASDAQ:SPWH) Q1 CY2026 Sales Beat Estimates, Stock Jumps 23.1%",
+      "Sportsman's Warehouse (SPWH) To Report Earnings Tomorrow: Here Is What To Expect"
+    ],
+    "scored_at": "2026-06-21T21:02:59"
+  },
+  "EDIT": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.3x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +3.1% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 79M shares \u2014 adequate liquidity",
+      "\u2705 Up 2% from open \u2014 reasonable entry point",
+      "\u2705 +10% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 52.0% ($1.910/$3.310) \u2014 extremely wide, instant ~26% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 60
+    },
+    "headlines": [
+      "Why Is Editas (EDIT) Down 12.4% Since Last Earnings Report?",
+      "CRISPR Therapeutics vs. Editas Medicine: Which Gene Editing Stock Is a Better Buy in 2026?",
+      "Some Analysts Just Cut Their Editas Medicine, Inc. (NASDAQ:EDIT) Estimates",
+      "EDIT's Q1 Loss Narrower Than Expected, Pipeline in Focus",
+      "Company News for May 6, 2026"
+    ],
+    "scored_at": "2026-06-21T21:03:02"
+  },
+  "PYXS": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.4x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +0.0% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 40M shares \u2014 adequate liquidity",
+      "\u2705 Up 7% from open \u2014 reasonable entry point",
+      "\u2705 +22% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 47.8% ($1.500/$2.470) \u2014 extremely wide, instant ~24% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 60
+    },
+    "headlines": [
+      "Analysts See Nearly 3X Upside in Pyxis Oncology (PYXS)",
+      "Creative Global Technology Holdings And 2 Other Promising Penny Stocks",
+      "NanoViricides\u2019 Measles Treatment Granted Orphan Drug Designation by FDA",
+      "3 Penny Stocks With Market Caps Under $400M To Consider",
+      "3 Penny Stocks With Market Caps Over $50M To Watch"
+    ],
+    "scored_at": "2026-06-21T21:03:05"
+  },
+  "ZVIA": {
+    "score": 18,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.9x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +2.3% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 50M shares \u2014 adequate liquidity",
+      "\u2705 Up 17% from open \u2014 reasonable entry point",
+      "\u2705 +11% over 5 days \u2014 reasonable momentum",
+      "\u26a0\ufe0f Bid-ask spread 3.9% ($1.440/$1.500) \u2014 wide spread, expect slippage"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 12,
+      "total": 32
+    },
+    "headlines": [
+      "Zevia director named CEO at US soft-drinks firm",
+      "Former Red Bull exec tapped to lead turnaround at Zevia",
+      "Suja Life Sees 66% EBITDA Growth as Functional Beverage Boom Accelerates",
+      "Zevia PBC (ZVIA): 8 Best Up and Coming Penny Stocks to Buy Now",
+      "Commerce.com And 2 Other Penny Stocks To Watch Closely"
+    ],
+    "scored_at": "2026-06-21T21:03:08"
+  },
+  "VLN": {
+    "score": 30,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.8x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +4.8% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 74M shares \u2014 adequate liquidity",
+      "\u2705 Up 3% from open \u2014 reasonable entry point",
+      "\u2705 +10% over 5 days \u2014 reasonable momentum",
+      "\u26a0\ufe0f Bid-ask spread 2.0% ($2.500/$2.550) \u2014 wide spread, expect slippage"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 12,
+      "total": 20
+    },
+    "headlines": [
+      "Is Valens Semiconductor Ltd. (VLN) One of the Best Semiconductor Stocks to Buy Under $30?",
+      "Valens Semiconductor Ltd. (NYSE:VLN) Released Earnings Last Week And Analysts Lifted Their Price Target To US$4.33",
+      "Valens Semiconductor Q1 Earnings Call Highlights",
+      "Does Valens Semiconductor's (VLN) Q2 Margin Guidance and Insider Sales Recast Its Long-Term Growth Story?",
+      "Valens Semiconductor Ltd (VLN) Q1 2026 Earnings Call Highlights: Surpassing Revenue and Margin ..."
+    ],
+    "scored_at": "2026-06-21T21:03:11"
+  },
+  "CCCC": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.7x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +0.8% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 84M shares \u2014 adequate liquidity",
+      "\u2705 Up 3% from open \u2014 reasonable entry point",
+      "\u2705 +7% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 47.7% ($3.010/$4.990) \u2014 extremely wide, instant ~24% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 60
+    },
+    "headlines": [
+      "Are Medical Stocks Lagging  C4 Therapeutics (CCCC) This Year?",
+      "C4 Therapeutics Reports 53% Response Rate for Cemsidomide at RP2D",
+      "C4 Therapeutics (CCCC) Upgraded to Buy: What Does It Mean for the Stock?",
+      "Has ABCELLERA BIOLG (ABCL) Outpaced Other Medical Stocks This Year?",
+      "C4 Therapeutics, Inc. (NASDAQ:CCCC) Just Reported And Analysts Have Been Lifting Their Price Targets"
+    ],
+    "scored_at": "2026-06-21T21:03:14"
+  },
+  "QBTS": {
+    "score": 30,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.0x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +3.2% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 358M shares \u2014 adequate liquidity",
+      "\u2705 Up 4% from open \u2014 reasonable entry point",
+      "\u2705 +4% over 5 days \u2014 reasonable momentum",
+      "\u2705 Bid-ask spread 0.7% \u2014 tight, good liquidity"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 20
+    },
+    "headlines": [
+      "The Next Hot Quantum Stock Is an AI Data-Center Play, Too",
+      "Mizuho Raises PT On D-Wave Quantum (QBTS) To $35, Maintains \u201cOutperform\u201d Rating",
+      "MarketBeat Week in Review \u2013 06/15 - 06/19",
+      "How Could Federal Backing Advance D-Wave's Quantum Efforts?",
+      "D Wave Quantum (QBTS) Secures $100 Million And Sets 100 Logical Qubit Roadmap"
+    ],
+    "scored_at": "2026-06-21T21:03:16"
+  },
+  "SMCI": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.1x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +2.4% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 509M shares \u2014 adequate liquidity",
+      "\u2705 Up 8% from open \u2014 reasonable entry point",
+      "\u2705 -4% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 11.2% ($29.000/$32.420) \u2014 extremely wide, instant ~6% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 60
+    },
+    "headlines": [
+      "Super Micro Jumped More Than 10%. Is the AI Server Maker Finally Turning a Corner?",
+      "Why Super Micro Computer (SMCI) Needs Fresh Capital to Support Its AI Server Order Surge",
+      "Super Micro Is Up 10% Today: Is It Outperforming Other AI Server Stocks Like Dell?",
+      "Can SMCI's $7 Billion Capital Raise Plan Help it Sustain AI Growth?",
+      "Supermicro (SMCI) Finalizes $7 Billion Financing To Fund AI Server Backlog"
+    ],
+    "scored_at": "2026-06-21T21:03:19"
+  },
+  "SMRT": {
+    "score": 30,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.7x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +0.0% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 171M shares \u2014 adequate liquidity",
+      "\u2705 Up 6% from open \u2014 reasonable entry point",
+      "\u2705 -2% over 5 days \u2014 reasonable momentum",
+      "\u2705 Bid-ask spread 0.9% \u2014 tight, good liquidity"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 20
+    },
+    "headlines": [
+      "2 Cash-Heavy Stocks with Promising Prospects and 1 We Ignore",
+      "Why Is SmartRent (SMRT) Stock Soaring Today",
+      "3 Reasons to Avoid SMRT and 1 Stock to Buy Instead",
+      "SMRT Holdings Berhad's (KLSE:SMRT) Conservative Accounting Might Explain Soft Earnings",
+      "Commerce.com And 2 Other Penny Stocks To Watch Closely"
+    ],
+    "scored_at": "2026-06-21T21:03:22"
+  },
+  "SVC": {
+    "score": 2,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 3.0x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +2.5% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 535M shares \u2014 adequate liquidity",
+      "\u2705 Up 3% from open \u2014 reasonable entry point",
+      "\u2705 +3% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 29.6% ($1.440/$1.940) \u2014 extremely wide, instant ~15% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 48
+    },
+    "headlines": [
+      "Top Undervalued Small Caps With Insider Action In June 2026",
+      "Service Properties Trust (SVC) Is Up 9.7% After Analyst Backs Leverage Story Despite Wider Q1 Loss",
+      "Undervalued Small Caps With Insider Activity To Consider In May 2026",
+      "A Look At Service Properties Trust (SVC) Valuation After Softer Q1 Results And Wider Net Loss",
+      "Service Properties Trust Q1 Earnings Call Highlights"
+    ],
+    "scored_at": "2026-06-21T21:03:25"
+  },
+  "TGE": {
+    "score": 20,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 0.5x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap -3.7% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u26a0\ufe0f Float 7.5M shares \u2014 small float, price can reverse sharply",
+      "\u2705 Up 16% from open \u2014 reasonable entry point",
+      "\u2705 +47% over 5 days \u2014 reasonable momentum",
+      "\u2705 Bid-ask spread 0.8% \u2014 tight, good liquidity"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 10,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 30
+    },
+    "headlines": [
+      "The Generation Essentials (TGE) to Acquire New York Tribeca Hotel",
+      "Calculating The Intrinsic Value Of The Generation Essentials Group (NYSE:TGE)",
+      "AMTD and TGE plan potential acquisitions of various hotels"
+    ],
+    "scored_at": "2026-06-21T21:03:28"
+  },
+  "REAL": {
+    "score": 2,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.2x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +4.1% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 110M shares \u2014 adequate liquidity",
+      "\u2705 Up 5% from open \u2014 reasonable entry point",
+      "\u2705 +27% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 50.0% ($8.980/$15.200) \u2014 extremely wide, instant ~25% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 48
+    },
+    "headlines": [
+      "The RealReal vs. RH: Which Consumer Stock Is a Better Buy in 2026?",
+      "Is the Luxury Handbag\u2019s Heyday Ending?",
+      "Stocks Rally on U.S.-Iran Deal to Open the Strait of Hormuz",
+      "The RealReal's CFO Sold Over 35,000 Company Shares. Here's What That Means for Investors.",
+      "The RealReal (REAL) Upgraded to Buy: What Does It Mean for the Stock?"
+    ],
+    "scored_at": "2026-06-21T21:03:31"
+  },
+  "Q": {
+    "score": 42,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 3.4x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +2.4% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 209M shares \u2014 adequate liquidity",
+      "\u2705 Up 5% from open \u2014 reasonable entry point",
+      "\u2705 +13% over 5 days \u2014 reasonable momentum",
+      "\u2705 Bid-ask spread 0.5% \u2014 tight, good liquidity"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 8
+    },
+    "headlines": [
+      "Qnity\u2019s New AI Chip Materials Launch Tests Valuation And Debt Concerns",
+      "Qnity Electronics (Q) Among Our Best Up and Coming AI Stocks",
+      "Qnity Electronics, Inc. (Q) Price Target Raised to $200 on Strong AI-Driven Demand Trends",
+      "Qnity Electronics Stock: Analyst Estimates & Ratings",
+      "Jim Cramer on Qnity: \u201cI Think It\u2019s Too Expensive for the Moment\u201d"
+    ],
+    "scored_at": "2026-06-21T21:03:34"
+  },
+  "UXIN": {
+    "score": 2,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.1x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +2.2% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 85M shares \u2014 adequate liquidity",
+      "\u2705 Up 3% from open \u2014 reasonable entry point",
+      "\u2705 -9% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 30.2% ($1.640/$2.220) \u2014 extremely wide, instant ~15% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 48
+    },
+    "headlines": [
+      "Asian Equities Traded in the US as American Depositary Receipts Rise Sharply in Thursday Trading",
+      "Asian Equities Traded in the US as American Depositary Receipts Rise Sharply in Wednesday Trading",
+      "Uxin Ltd (UXIN) Q1 2026 Earnings Call Highlights: Surging Retail Sales Amid Market Challenges",
+      "Asian Equities Traded in the US as American Depositary Receipts Lower in Tuesday Trading",
+      "Uxin Q1 Earnings Call Highlights"
+    ],
+    "scored_at": "2026-06-21T21:03:37"
+  },
+  "ZBIO": {
+    "score": 2,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 3.0x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +1.9% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 41M shares \u2014 adequate liquidity",
+      "\u2705 Up 5% from open \u2014 reasonable entry point",
+      "\u2705 +11% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 51.1% ($14.010/$24.110) \u2014 extremely wide, instant ~26% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 48
+    },
+    "headlines": [
+      "Zenas BioPharma's CEO Purchased 60,000 Company Shares. Here's a Deeper Look at the Transaction.",
+      "Exchange-Traded Funds, Equity Futures Mixed Pre-Bell Wednesday Amid Fresh Economic Signals",
+      "A Look At Zenas BioPharma (ZBIO) Valuation After Strong 1-Year Return And Recent Share Price Weakness",
+      "Insiders Buy the Dip in These 2 Crushed Stocks With Strong Buy Ratings",
+      "Why Zenas BioPharma (ZBIO) Is Down 7.7% After Reporting a Sharply Wider Quarterly Net Loss"
+    ],
+    "scored_at": "2026-06-21T21:03:40"
+  },
+  "MKSI": {
+    "score": 2,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.0x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +4.1% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 67M shares \u2014 adequate liquidity",
+      "\u2705 Up 5% from open \u2014 reasonable entry point",
+      "\u2705 +18% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 13.7% ($371.030/$426.600) \u2014 extremely wide, instant ~7% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 48
+    },
+    "headlines": [
+      "Coherent's Good News Gets A Cold Shoulder",
+      "Can MKS (MKSI) Run Higher on Rising Earnings Estimates?",
+      "Decoding LRCX Stock's Premium Valuation",
+      "How Much Upside Can LRCX Stock's Growth Deliver?",
+      "Can KLA's Yield Tools Power the Next Leg of AI Chip Growth?"
+    ],
+    "scored_at": "2026-06-21T21:03:43"
+  },
+  "LESL": {
+    "score": 30,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 0.9x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +0.0% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up 19% from open \u2014 reasonable entry point",
+      "\u2705 +15% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 20
+    },
+    "headlines": [
+      "A Look Back at Consumer Retail Stocks\u2019 Q1 Earnings: Leslie's (NASDAQ:LESL) Vs The Rest Of The Pack",
+      "3 Unpopular Stocks We Steer Clear Of",
+      "5 Must-Read Analyst Questions From Leslie's\u2019s Q1 Earnings Call",
+      "LESL Q1 Deep Dive: Customer Re-engagement and Cost Initiatives Drive Margin Gains",
+      "Leslie's (LESL) Reports Earnings Tomorrow: What To Expect"
+    ],
+    "scored_at": "2026-06-21T21:03:46"
+  },
+  "COTY": {
+    "score": 50,
+    "raw_score": 50,
+    "grade": "MEDIUM",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u2705 Volume 8.0x average \u2014 solid conviction",
+      "\u2705 Gap +0.5% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up 2% from open \u2014 reasonable entry point",
+      "\u2705 -4% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 0,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 0
+    },
+    "headlines": [
+      "Coty Inc (COTY) Among Our Best Undervalued Stocks to Buy Under $5",
+      "3 Reasons COTY is Risky and 1 Stock to Buy Instead",
+      "Coty Inc (COTY): Marc Jacobs Beauty Cosmetics Line Is Back",
+      "Assessing Coty (COTY) Valuation After Steep Share Price And Total Return Declines",
+      "Why Is Coty (COTY) Down 28.3% Since Last Earnings Report?"
+    ],
+    "scored_at": "2026-06-21T21:03:51"
+  },
+  "ENR": {
+    "score": 42,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.2x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +1.8% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up 6% from open \u2014 reasonable entry point",
+      "\u2705 +8% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 8
+    },
+    "headlines": [
+      "Strength Seen in Energizer (ENR): Can Its 7.8% Jump Turn into More Strength?",
+      "3 Russell 2000 Stocks That Fall Short",
+      "Evaluating Energizer Holdings (ENR) Valuation After Recent Short Term Share Price Momentum",
+      "Why Is Energizer (ENR) Down 2% Since Last Earnings Report?",
+      "1 Consumer Stock to Keep an Eye On and 2 We Ignore"
+    ],
+    "scored_at": "2026-06-21T21:03:54"
+  },
+  "NVTS": {
+    "score": 30,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 0.9x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +5.7% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up 2% from open \u2014 reasonable entry point",
+      "\u2705 +8% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 20
+    },
+    "headlines": [
+      "Energy Expert: Electric Vehicles Are the \u2018Keystone Species\u2019 of the Next Megatrend. Will Tesla\u2019s Stock See Massive Gains?",
+      "Navitas Semiconductor (NVTS) Is Down 6.7% After Nvidia AI MGX Showcase Tie\u2011In And $500M ATM Plan",
+      "Why Navitas Semiconductor Stock Soared Today",
+      "From Crypto to AI: Insiders Are Trading These 3 Stocks",
+      "Why Navitas Semiconductor Stock Plummeted This Week"
+    ],
+    "scored_at": "2026-06-21T21:03:58"
+  },
+  "INTC": {
+    "score": 18,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.8x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +8.8% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up 2% from open \u2014 reasonable entry point",
+      "\u2705 +15% over 5 days \u2014 reasonable momentum",
+      "\u26a0\ufe0f Bid-ask spread 4.1% ($129.000/$134.540) \u2014 wide spread, expect slippage"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 12,
+      "total": 32
+    },
+    "headlines": [
+      "Why Is INTC Stock Jumping Over 5% In Overnight Trading?",
+      "S&P 500, Nasdaq, Dow Futures Slip After Trump Warns Iran Of Fresh Strikes Over Hormuz Standoff: INTC, MLTX, SNDK, KEEL I",
+      "MRVL, INTC, MU Stocks Hit 52-Week Highs Last Week: What Fueled The Surge?",
+      "Trump says Intel will make chips for Apple in a major win for U.S. manufacturing",
+      "Intel Is Stealing the Foundry Spotlight. Is TSMC Still the Most Important Company in Chips?"
+    ],
+    "scored_at": "2026-06-21T21:04:01"
+  },
+  "QCOM": {
+    "score": 17,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 3.2x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +3.6% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up 2% from open \u2014 reasonable entry point",
+      "\u2705 +11% over 5 days \u2014 reasonable momentum",
+      "\u26a0\ufe0f Bid-ask spread 8.2% ($218.000/$236.630) \u2014 very wide, high slippage risk"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 25,
+      "total": 33
+    },
+    "headlines": [
+      "MarketBeat Week in Review \u2013 06/15 - 06/19",
+      "QUALCOMM (QCOM) Stock Could Be 34.2% Overvalued Despite Its Recent Rally",
+      "3 Semiconductor Stocks We Find Risky",
+      "Strength Seen in Qualcomm (QCOM): Can Its 6.2% Jump Turn into More Strength?",
+      "Is Trending Stock QUALCOMM Incorporated (QCOM) a Buy Now?"
+    ],
+    "scored_at": "2026-06-21T21:04:05"
+  },
+  "MU": {
+    "score": 30,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.5x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +6.2% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up 2% from open \u2014 reasonable entry point",
+      "\u2705 +14% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 20
+    },
+    "headlines": [
+      "Micron Q3 earnings, new home sales, Fed's preferred inflation data: What to watch this week",
+      "Micron Technology (MU) \u2013 Among the Top 12 Dividend Stocks to Buy According to Billionaire Cliff Asness",
+      "FedEx, Micron Earnings and PCE Data Set to Shape Markets This Week",
+      "MRVL, INTC, MU Stocks Hit 52-Week Highs Last Week: What Fueled The Surge?",
+      "The Entire Micron Investment Thesis Comes Down to This One Number"
+    ],
+    "scored_at": "2026-06-21T21:04:08"
+  },
+  "SVCO": {
+    "score": 30,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.3x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +1.3% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up 4% from open \u2014 reasonable entry point",
+      "\u2705 +16% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 20
+    },
+    "headlines": [
+      "Silvaco (SVCO) Launches Industry-First MIPI C-PHY/D-PHY Combo IP on TSMC N2P Process",
+      "3 Stocks Estimated To Be Trading 16.4% To 42% Below Intrinsic Value",
+      "Silvaco Group Q1 Earnings Call Highlights",
+      "Silvaco Group, Inc. (SVCO) Reports Q1 Loss, Tops Revenue Estimates",
+      "FormFactor (FORM) Tops Q1 Earnings and Revenue Estimates"
+    ],
+    "scored_at": "2026-06-21T21:04:11"
+  },
+  "TXG": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.0x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +2.7% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up 5% from open \u2014 reasonable entry point",
+      "\u2705 +20% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 48.9% ($25.250/$42.240) \u2014 extremely wide, instant ~24% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 60
+    },
+    "headlines": [
+      "10x Genomics, Cleveland Clinic Team Up on Bladder Cancer Diagnostics",
+      "10x Genomics (TXG): Buy, Sell, or Hold Post Q1 Earnings?",
+      "Cathie Wood Cleans House: Another Day Of Heavy Sales",
+      "X-Energy (XE) Powers 13.5% as Cathie Wood Gobbles More Stake",
+      "Cathie Wood Buys $444 Million in SpaceX, Dumps Tesla and AMD"
+    ],
+    "scored_at": "2026-06-21T21:04:15"
+  },
+  "CRDO": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.2x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +3.8% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 167M shares \u2014 adequate liquidity",
+      "\u2705 Up 5% from open \u2014 reasonable entry point",
+      "\u2705 +3% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 25.8% ($254.800/$324.950) \u2014 extremely wide, instant ~13% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 60
+    },
+    "headlines": [
+      "MarketBeat Week in Review \u2013 06/15 - 06/19",
+      "ALAB Rides on Strong Aries and Taurus Demand: A Sign for More Upside?",
+      "How Credo Technology (CRDO) Is Using DustPhotonics to Build a Deeper AI Optical Connectivity Stack",
+      "Credo Technology Group Holding (CRDO) Stock Could Be 109.1% Overvalued After Its Recent Run",
+      "Credo Technologies Accelerates AI\u2014Its Stock Price Will Follow"
+    ],
+    "scored_at": "2026-06-21T21:04:18"
+  },
+  "UCTT": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.1x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +6.7% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 44M shares \u2014 adequate liquidity",
+      "\u2705 Up 2% from open \u2014 reasonable entry point",
+      "\u2705 +16% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 51.3% ($88.440/$150.690) \u2014 extremely wide, instant ~26% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 60
+    },
+    "headlines": [
+      "UCTT Rides on Holistic Growth Focus: Is the Stock Worth Buying Now?",
+      "What Does the Ultra Clean CFO's Sale of Company Shares Worth $1.3 Million Mean for Investors?",
+      "Ultra Clean's Long-Term Targets Tracking Ahead of Plan, Oppenheimer Says",
+      "Ultra Clean Holdings (UCTT) Valuation After AI Driven Earnings Beat And Rising Analyst Optimism",
+      "Ultra Clean and Thor Industries have been highlighted as Zacks Bull and Bear of the Day"
+    ],
+    "scored_at": "2026-06-21T21:04:21"
+  },
+  "SEZL": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.4x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +4.3% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 17M shares \u2014 adequate liquidity",
+      "\u2705 Up 6% from open \u2014 reasonable entry point",
+      "\u2705 +27% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 45.8% ($118.080/$192.830) \u2014 extremely wide, instant ~23% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 60
+    },
+    "headlines": [
+      "Sezzle (SEZL) Among The Tech Stocks To Sell According To Billionaires",
+      "SoFi, Sezzle, and Affirm Shares Skyrocket, What You Need To Know",
+      "Sezzle (SEZL) Is Up 14.4% After Launching Expanded Rewards Hub And New Lending Options",
+      "Sezzle Expands Beyond BNPL As New Features Meet Rich Valuation",
+      "Is Sezzle Inc. (SEZL) Stock Outpacing Its Business Services Peers This Year?"
+    ],
+    "scored_at": "2026-06-21T21:04:24"
+  },
+  "ROOT": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.4x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +2.9% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u26a0\ufe0f Float 12.6M shares \u2014 small float, price can reverse sharply",
+      "\u2705 Up 4% from open \u2014 reasonable entry point",
+      "\u2705 -5% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 49.9% ($37.240/$63.160) \u2014 extremely wide, instant ~25% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 10,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 70
+    },
+    "headlines": [
+      "Lemonade Stock Plunges 16% in 3 Months: Time to Buy the Dip?",
+      "Root (ROOT) Q1 2026 Earnings Call Transcript",
+      "Root, Inc. Q1 2026 Earnings Call Summary",
+      "Root Q1 Earnings Call Highlights",
+      "Root (NASDAQ:ROOT) Misses Q1 CY2026 Sales Expectations, But Stock Soars 7.1%"
+    ],
+    "scored_at": "2026-06-21T21:04:27"
+  },
+  "SNDK": {
+    "score": 30,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.2x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +4.4% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 146M shares \u2014 adequate liquidity",
+      "\u2705 Up 7% from open \u2014 reasonable entry point",
+      "\u2705 +16% over 5 days \u2014 reasonable momentum",
+      "\u2705 Bid-ask spread -1.1% \u2014 tight, good liquidity"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 20
+    },
+    "headlines": [
+      "Jim Cramer Says Banks Like JPMorgan (JPM) \u201cAre Still Inexpensive\u201d",
+      "Don't Forget About Western Digital Amid Sandisk Euphoria",
+      "Sandisk Stock Is Up More Than 5,900% Since It Spun Off From Western Digital. Is It Too Late to Buy?",
+      "Sandisk AI Memory Boom Is Far From Over",
+      "This Artificial Intelligence (AI) Stock Is Up 4,800% in the Past Year. Wall Street Says This Will Happen Next."
+    ],
+    "scored_at": "2026-06-21T21:04:30"
+  },
+  "ALGM": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.6x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +6.0% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 125M shares \u2014 adequate liquidity",
+      "\u2705 Up 3% from open \u2014 reasonable entry point",
+      "\u2705 +23% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 13.8% ($54.350/$62.490) \u2014 extremely wide, instant ~7% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 60
+    },
+    "headlines": [
+      "3 Unpopular Stocks We Find Risky",
+      "Allegro MicroSystems (ALGM) Moves 9.3% Higher: Will This Strength Last?",
+      "Allegro MicroSystems, Lam Research, and Applied Materials Shares Are Soaring, What You Need To Know",
+      "Has Analog Devices (ADI) Outpaced Other Computer and Technology Stocks This Year?",
+      "3 Profitable Stocks We Keep Off Our Radar"
+    ],
+    "scored_at": "2026-06-21T21:04:33"
+  },
+  "HPP": {
+    "score": 5,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 2.0x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +3.1% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 50M shares \u2014 adequate liquidity",
+      "\u2705 Up 6% from open \u2014 reasonable entry point",
+      "\u2705 -4% over 5 days \u2014 reasonable momentum",
+      "\u26a0\ufe0f Bid-ask spread 8.5% ($14.510/$15.750) \u2014 very wide, high slippage risk"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 25,
+      "total": 45
+    },
+    "headlines": [
+      "Netflix Moves On Radford Studio At $400 Million",
+      "Are Investors Undervaluing Hudson Pacific Properties (HPP) Right Now?",
+      "Stocks Indexes Finish Mostly Lower as Chipmakers Retreat",
+      "Broader Market Weakens as Energy and Software Stocks Fall",
+      "Stocks Supported by Lower Crude Oil Prices and Bond Yields"
+    ],
+    "scored_at": "2026-06-21T21:04:36"
+  },
+  "CRNC": {
+    "score": 2,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 3.0x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +1.5% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 44M shares \u2014 adequate liquidity",
+      "\u2705 Up 6% from open \u2014 reasonable entry point",
+      "\u2705 -0% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 43.3% ($7.900/$12.560) \u2014 extremely wide, instant ~22% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 48
+    },
+    "headlines": [
+      "Why SoundHound's Pipeline Growth Matters for the SOUN Stock",
+      "Is SoundHound Stock Still a Strong AI Play After the Q1 Selloff?",
+      "Cerence (CRNC) Q2 Earnings Miss Estimates",
+      "Cerence (CRNC) Q2 2026 Earnings Transcript",
+      "Cerence (CRNC) Expands BYD Partnership for LLM-Powered In-Car AI"
+    ],
+    "scored_at": "2026-06-21T21:04:38"
+  },
+  "PRTA": {
+    "score": 2,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.7x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +1.6% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 37M shares \u2014 adequate liquidity",
+      "\u2705 Up 4% from open \u2014 reasonable entry point",
+      "\u2705 +8% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 50.6% ($6.520/$11.040) \u2014 extremely wide, instant ~25% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 48
+    },
+    "headlines": [
+      "Adaptive Biotechnologies (ADPT) Moves 9.7% Higher: Will This Strength Last?",
+      "High Insider Ownership Growth Stocks To Watch In May 2026",
+      "Earnings Beat: Prothena Corporation plc Just Beat Analyst Forecasts, And Analysts Have Been Updating Their Models",
+      "Stock Market Today, April 29: KalVista Pharmaceuticals Surges on Chiesi Group Acquisition Announcement",
+      "3 Growth Companies Insiders Are Eager To Hold"
+    ],
+    "scored_at": "2026-06-21T21:04:41"
+  },
+  "CBRL": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.1x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +2.1% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 20M shares \u2014 adequate liquidity",
+      "\u2705 Up 6% from open \u2014 reasonable entry point",
+      "\u2705 +4% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 49.5% ($34.550/$57.990) \u2014 extremely wide, instant ~25% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 60
+    },
+    "headlines": [
+      "1 Mooning  Stock with Impressive Fundamentals and 2 We Find Risky",
+      "Is Cracker Barrel back? What the chain changed after logo backlash",
+      "A Major Short Squeeze Could Be Brewing in Cracker Barrel Stock",
+      "Cooking Up Profits: Cracker Barrel\u2019s Turnaround",
+      "MarketBeat Week in Review \u2013 06/08 - 06/12"
+    ],
+    "scored_at": "2026-06-21T21:04:44"
+  },
+  "DFH": {
+    "score": 42,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.4x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +1.0% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up 6% from open \u2014 reasonable entry point",
+      "\u2705 +3% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 8
+    },
+    "headlines": [
+      "Should You Consider Dream Finders Homes (DFH) for a Re-Entry?",
+      "Dell and Dream Finders Homes have been highlighted as Zacks Bull and Bear of the Day",
+      "Why LGI Homes (LGIH) Stock Is Up Today",
+      "Assessing Dream Finders Homes (DFH) Valuation After Recent Share Price Weakness",
+      "Western Digital and Dream Finders Homes have been highlighted as Zacks Bull and Bear of the Day"
+    ],
+    "scored_at": "2026-06-21T21:04:47"
+  },
+  "MBC": {
+    "score": 2,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.1x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +1.0% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 112M shares \u2014 adequate liquidity",
+      "\u2705 Up 4% from open \u2014 reasonable entry point",
+      "\u2705 -1% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 11.0% ($8.600/$9.600) \u2014 extremely wide, instant ~6% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 48
+    },
+    "headlines": [
+      "Spotlight On Undervalued Small Caps With Insider Activity In June 2026",
+      "MasterBrand Director Buys 11,587 Shares Amid Stock's 19% Drop. What It Could Mean",
+      "R. Banyard Bought 8.0% More Shares In MasterBrand",
+      "MasterBrand Q1 Earnings Call Highlights",
+      "MasterBrand (MBC) Valuation Check After Softer Q1 Results And Weaker Sales Outlook"
+    ],
+    "scored_at": "2026-06-21T21:04:51"
+  },
+  "IMSR": {
+    "score": 0,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.4x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +4.0% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 60M shares \u2014 adequate liquidity",
+      "\u2705 Up 6% from open \u2014 reasonable entry point",
+      "\u2705 +18% over 5 days \u2014 reasonable momentum",
+      "\ud83d\udeab Bid-ask spread 45.8% ($6.140/$10.040) \u2014 extremely wide, instant ~23% loss on entry"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 40,
+      "total": 60
+    },
+    "headlines": [
+      "Nuclear Stocks Jump. Oklo In Advanced DOE Plutonium Talks For Reactor Fuel.",
+      "Terrestrial Energy: Projects Progress & DOE Programs Strengthen Commercialization \u2013 Quarterly Update Report",
+      "Terrestrial Energy Inc (IMSR) Q1 2026 Earnings Call Highlights: Strategic Advances Amid Rising Costs",
+      "Terrestrial Energy Inc. Q1 2026 Earnings Call Summary",
+      "Terrestrial Energy Q1 Earnings Call Highlights"
+    ],
+    "scored_at": "2026-06-21T21:04:53"
+  },
+  "CHPT": {
+    "score": 30,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\ud83d\udeab Volume 1.7x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +1.4% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 24M shares \u2014 adequate liquidity",
+      "\u2705 Up 6% from open \u2014 reasonable entry point",
+      "\u2705 +26% over 5 days \u2014 reasonable momentum",
+      "\u2705 Bid-ask spread 1.0% \u2014 tight, good liquidity"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 0,
+      "total": 20
+    },
+    "headlines": [
+      "Has ChargePoint (CHPT) Outpaced Other Auto-Tires-Trucks Stocks This Year?",
+      "ChargePoint (CHPT) Is Attractively Priced Despite Fast-paced Momentum",
+      "High gas prices have more Americans opting for EVs: ChargePoint data",
+      "Array, ChargePoint, and Wabash Stocks Trade Up, What You Need To Know",
+      "The fastest EV charger in the world isn\u2019t coming to America"
+    ],
+    "scored_at": "2026-06-21T21:04:56"
+  },
+  "FLO": {
+    "score": 37,
+    "raw_score": 50,
+    "grade": "LOW",
+    "reason": "error: Error code: 402 - {'error': {'message': 'Insufficient Balanc",
+    "sentiment": "HOLD",
+    "hold_time": "INTRADAY",
+    "catalysts": [],
+    "risks": [],
+    "warnings": [
+      "\u26a0\ufe0f Volume 2.5x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap -0.4% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.0% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 195M shares \u2014 adequate liquidity",
+      "\u2705 Up 7% from open \u2014 reasonable entry point",
+      "\u2705 +1% over 5 days \u2014 reasonable momentum",
+      "\u2139\ufe0f Bid-ask spread 1.5% ($7.650/$7.770) \u2014 moderate spread"
+    ],
+    "penalties": {
+      "timing": 0,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "spread": 5,
+      "total": 13
+    },
+    "headlines": [
+      "Flowers Foods' Snack Expansion Gains Steam: Can It Last?",
+      "Flowers Foods (FLO) Stock Valuation After CPI-Driven Rotation Into Defensive Staples",
+      "Do Flowers Foods' (FLO) Governance Moves Subtly Recast Its Defensive Bakery Investment Narrative?",
+      "Flowers Foods Board Change Raises Questions On Oversight And Valuation Gap",
+      "Simply Good Foods, J. M. Smucker, and Flowers Foods Shares Are Soaring, What You Need To Know"
+    ],
+    "scored_at": "2026-06-21T21:04:59"
+  }
+}

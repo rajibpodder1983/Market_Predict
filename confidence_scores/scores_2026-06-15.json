@@ -1,0 +1,569 @@
+{
+  "GPUS": {
+    "score": 29,
+    "raw_score": 72,
+    "grade": "LOW",
+    "reason": "Mining pivot to AI with substantial capital deployment; buyback signals management confidence.",
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\u2705 Volume 23.2x average \u2014 very strong conviction",
+      "\u2139\ufe0f Gap +34% \u2014 moderate gap, some room remains",
+      "\u2705 SPY +1.8% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 460M shares \u2014 adequate liquidity",
+      "\u2139\ufe0f Already up 35% from open \u2014 moderate move, some upside remains",
+      "\u2705 +51% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 0,
+      "gap": 5,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 8,
+      "multiday_run": 0,
+      "total": 43
+    },
+    "headlines": [
+      "Another Bitcoin Miner Is Pivoting Fully To AI: Hyperscale Data Sees $2.5 Billion Opportunity In Michigan Campus",
+      "GPUS Stock Dips After Hyperscale Data Halts Dilution For $5M Buyback \u2013 Retail Rejoices",
+      "Smaller Bitcoin Treasuries Add 603 BTC as Strategy Pauses Buying",
+      "Bitcoin Treasury Bet Sends GPUS Stock Higher Pre-Market \u2013 Hyperscale Data Unveils Buyback Plan",
+      "Hyperscale Data Reports $102M in Assets, Surpassing Market Value"
+    ],
+    "scored_at": "2026-06-15T13:44:21"
+  },
+  "BTQ": {
+    "score": 34,
+    "raw_score": 72,
+    "grade": "LOW",
+    "reason": "Quantum stablecoin pilot with regulatory backing; mixed Bitcoin threat context.",
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\u26a0\ufe0f Volume 4.3x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +6.5% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.8% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 90M shares \u2014 adequate liquidity",
+      "\u2705 Up 21% from open \u2014 reasonable entry point",
+      "\u2705 +24% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 38
+    },
+    "headlines": [
+      "BTQ Technologies (NEOE:BTQ) Is Up 22.9% After QSSN Powers South Korea\u2019s First Bank-Led KRW Stablecoin Pilot \u2013 Has The Bu",
+      "A Look At BTQ Technologies (NEOE:BTQ) Valuation After Its Quantum Stablecoin Pilot Progress",
+      "South Korea Beats the Quantum Threat to Stablecoins With New Pilot Program",
+      "BTQ Technologies And 2 Other TSX Penny Stocks To Watch Closely",
+      "New study identifies real quantum threat to Bitcoin"
+    ],
+    "scored_at": "2026-06-15T13:44:13"
+  },
+  "RGNT": {
+    "score": 0,
+    "raw_score": 72,
+    "grade": "LOW",
+    "reason": "CFO/CBO appointment and GelrinC commercial launch progress justify surge; healthcare sector headwinds noted.",
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\u2705 Volume 6.3x average \u2014 solid conviction",
+      "\u2705 Gap +13.3% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.8% \u2014 rising market, tailwind for momentum plays",
+      "\ud83d\udeab Already up 432% from open \u2014 extreme intraday move, most upside captured",
+      "\ud83d\udeab Up 634% in 5 days \u2014 parabolic run, distribution phase likely"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 0,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 35,
+      "multiday_run": 30,
+      "total": 95
+    },
+    "headlines": [
+      "Why Did RGNT Stock Surge More Than 850% Today?",
+      "Regentis Biomaterials (RGNT) Appoints New CFO/CBO as GelrinC Nears Commercial Launch",
+      "Sector Update: Health Care Stocks Slide Late Afternoon",
+      "Sector Update: Health Care Stocks Softer in Afternoon Trading"
+    ],
+    "scored_at": "2026-06-15T13:44:06"
+  },
+  "HUBC": {
+    "score": 7,
+    "raw_score": 72,
+    "grade": "LOW",
+    "reason": "Strong catalyst with 350% surge, new ownership filings, and major partnership announcement.",
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\u2705 Volume 20.5x average \u2014 very strong conviction",
+      "\u2139\ufe0f Gap +22% \u2014 moderate gap, some room remains",
+      "\u2705 SPY +1.8% \u2014 rising market, tailwind for momentum plays",
+      "\ud83d\udeab Float 0.0M shares \u2014 extremely tiny, severe dump risk after spike",
+      "\u2705 Up 16% from open \u2014 reasonable entry point",
+      "\u2705 -5% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 0,
+      "gap": 5,
+      "market": 0,
+      "float": 30,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 65
+    },
+    "headlines": [
+      "AMC, FLNC, HUBC Stocks Emerge Among Top Daily Gainers: What Fueled The Rally?",
+      "HUBC Stock Has Soared Over 350% Today \u2014 New Ownership Filings May Be the Catalyst",
+      "Top Premarket Gainers",
+      "BC-Most Active Stocks",
+      "HUB Security signs perpetual KYC, compliance services agreement with Kyrrex"
+    ],
+    "scored_at": "2026-06-15T13:44:17"
+  },
+  "WLDS": {
+    "score": 22,
+    "raw_score": 72,
+    "grade": "LOW",
+    "reason": "Financing round and patent catalyst provide concrete catalysts; penny stock volatility concerns remain.",
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\u2705 Volume 176.7x average \u2014 very strong conviction",
+      "\u2705 Gap +10.3% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.8% \u2014 rising market, tailwind for momentum plays",
+      "\u26a0\ufe0f Float 2.7M shares \u2014 very small float, high volatility both ways",
+      "\u2705 Up 14% from open \u2014 reasonable entry point",
+      "\u2705 +27% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 0,
+      "gap": 0,
+      "market": 0,
+      "float": 20,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 50
+    },
+    "headlines": [
+      "Wearable Devices Stock Explodes As Financing Round And Gesture Control Patent Fuel Hype",
+      "This Penny Stock Is Soaring on a Wearables Patent Win. Should You Buy Its Shares Now?",
+      "BC-Most Active Stocks"
+    ],
+    "scored_at": "2026-06-15T13:44:10"
+  },
+  "HQ": {
+    "score": 34,
+    "raw_score": 72,
+    "grade": "LOW",
+    "reason": "Analyst coverage initiation and quantum sector momentum drive positive sentiment.",
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\u2705 Volume 39.4x average \u2014 very strong conviction",
+      "\u2705 Gap +4.9% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.8% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 22M shares \u2014 adequate liquidity",
+      "\u2139\ufe0f Already up 56% from open \u2014 moderate move, some upside remains",
+      "\u2705 +59% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 0,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 8,
+      "multiday_run": 0,
+      "total": 38
+    },
+    "headlines": [
+      "The Quantum Race Is Heating Up, and Governments Worldwide Are Buying In",
+      "Needham Initiates Coverage of Horizon Quantum Holdings Ltd. (HQ)",
+      "You Love Quantum. You Just Don\u2019t Want to Buy Quantum.",
+      "What to Know About Pasqal, the Quantum Start-Up Going Public Soon",
+      "This Year\u2019s Biggest Quantum IPO Is Coming"
+    ],
+    "scored_at": "2026-06-15T13:44:24"
+  },
+  "CYPH": {
+    "score": 19,
+    "raw_score": 62,
+    "grade": "LOW",
+    "reason": "Mixed signals: Winklevoss backing and treasury accumulation positive, privacy bug concern negative.",
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\u26a0\ufe0f Volume 4.8x average \u2014 moderate, below 5x threshold",
+      "\u2139\ufe0f Gap +23% \u2014 moderate gap, some room remains",
+      "\u2705 SPY +1.8% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 89M shares \u2014 adequate liquidity",
+      "\u2705 Up 3% from open \u2014 reasonable entry point",
+      "\u2705 +15% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 8,
+      "gap": 5,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 43
+    },
+    "headlines": [
+      "Winklevoss-Backed Zcash Treasury Plunges Nearly 40% on ZEC Privacy Bug Concerns",
+      "Zcash Outpaces Bitcoin Gains as Key Development Team Raises $25 Million",
+      "David Beckham\u2019s Prenetics Ditches Bitcoin Strategy as Santa Rally Fails",
+      "Winklevoss-backed Cypherpunk buys $28 million of zcash, now owns 1.7% of supply",
+      "Is Zcash the Next Corporate Treasury Play? Cypherpunk Now Holds Nearly 2%"
+    ],
+    "scored_at": "2026-06-15T13:44:28"
+  },
+  "QTEX": {
+    "score": 34,
+    "raw_score": 72,
+    "grade": "LOW",
+    "reason": "Strong catalyst with funding and rebrand; premarket gainers mention provides confirmation.",
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\u2705 Volume 7.7x average \u2014 solid conviction",
+      "\u2705 Gap +18.2% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.8% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 33M shares \u2014 adequate liquidity",
+      "\u2139\ufe0f Already up 44% from open \u2014 moderate move, some upside remains",
+      "\u2705 +56% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 0,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 8,
+      "multiday_run": 0,
+      "total": 38
+    },
+    "headlines": [
+      "QTREX Quantum (QTEX) Is Up 322.3% After $10M Private Placement And Nasdaq Rebrand \u2013 What's Changed",
+      "Top Premarket Gainers"
+    ],
+    "scored_at": "2026-06-15T13:44:32"
+  },
+  "CUPR": {
+    "score": 0,
+    "raw_score": 72,
+    "grade": "LOW",
+    "reason": "Strong surge catalyst identified but lacks fundamental detail or verification.",
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\u26a0\ufe0f Volume 2.3x average \u2014 moderate, below 5x threshold",
+      "\u26a0\ufe0f Gap +176% \u2014 huge gap, catalyst fully priced in",
+      "\u2705 SPY +1.8% \u2014 rising market, tailwind for momentum plays",
+      "\ud83d\udeab Float 0.9M shares \u2014 extremely tiny, severe dump risk after spike",
+      "\u26a0\ufe0f Down -23% from open \u2014 strong selling pressure today",
+      "\u26a0\ufe0f Up 236% in 5 days \u2014 extended run, high reversal risk"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 8,
+      "gap": 25,
+      "market": 0,
+      "float": 30,
+      "intraday_move": 15,
+      "multiday_run": 20,
+      "total": 128
+    },
+    "headlines": [
+      "Sector Update: Healthcare Stocks Softer Late Afternoon",
+      "Top Midday Gainers",
+      "Sector Update: Healthcare Stocks Softer Monday Afternoon",
+      "Why Did CUPR Stock Surge Over 150% Today?"
+    ],
+    "scored_at": "2026-06-15T13:44:36"
+  },
+  "GDC": {
+    "score": 0,
+    "raw_score": 25,
+    "grade": "LOW",
+    "reason": "Major shareholder structure change and controversial Bitcoin acquisition causing sharp selloff.",
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\u26a0\ufe0f Volume 4.4x average \u2014 moderate, below 5x threshold",
+      "\u26a0\ufe0f Gap +67% \u2014 large gap, most upside already captured",
+      "\u2705 SPY +1.8% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 49M shares \u2014 adequate liquidity",
+      "\u26a0\ufe0f Down -37% from open \u2014 strong selling pressure today",
+      "\u2705 -4% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 8,
+      "gap": 15,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 15,
+      "multiday_run": 0,
+      "total": 68
+    },
+    "headlines": [
+      "TSX Penny Stocks With Market Caps Over CA$100M To Consider",
+      "TSX Dividend Stocks Spotlight Featuring Three Canadian Picks",
+      "GD Culture Group Limited's (NASDAQ:GDC) largest shareholders are retail investors with 19% ownership, insiders own 9.2%",
+      "GD Culture Shares Drop 28% After Bitcoin Acquisition Deal With Pallas Capital",
+      "GD Culture Group Sinks 28% After Acquiring 7,500 Bitcoin via Pallas Capital Deal"
+    ],
+    "scored_at": "2026-06-15T13:44:44"
+  },
+  "ORBS": {
+    "score": 0,
+    "raw_score": 32,
+    "grade": "LOW",
+    "reason": "Headlines mostly about other tokens (WLD, ETH); minimal ORBS-specific news.",
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\ud83d\udeab Volume 1.6x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +11.2% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.8% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 270M shares \u2014 adequate liquidity",
+      "\u2705 Up 7% from open \u2014 reasonable entry point",
+      "\u2705 +20% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 50
+    },
+    "headlines": [
+      "Sam Altman's WLD Extends Rally After Eightco Reveals 8.4% Stake In Worldcoin Supply",
+      "Why Is The Crypto Market Up Today?",
+      "BitMine Nears 5% Of ETH Supply With 5.5M Stack As Ether Falls 27% On Month",
+      "Arthur Hayes Puts A $10 Price Target On Sam Altman\u2019s Worldcoin \u2013 WLD Token Rallies To 4-Month High",
+      "Bitmine Buys 71,672 ETH, But Tom Lee Says Oil Is The 'The Biggest Headwind'"
+    ],
+    "scored_at": "2026-06-15T13:44:40"
+  },
+  "CAST": {
+    "score": 0,
+    "raw_score": 35,
+    "grade": "LOW",
+    "reason": "Profitability question suggests fundamental weakness, not catalyst.",
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\u26a0\ufe0f Volume 2.8x average \u2014 moderate, below 5x threshold",
+      "\ud83d\udeab Gap +213% \u2014 extreme gap, nearly all upside already captured",
+      "\u2705 SPY +1.8% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Float 16M shares \u2014 adequate liquidity",
+      "\u26a0\ufe0f Down -24% from open \u2014 strong selling pressure today",
+      "\u26a0\ufe0f Up 443% in 5 days \u2014 extended run, high reversal risk"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 8,
+      "gap": 35,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 15,
+      "multiday_run": 20,
+      "total": 108
+    },
+    "headlines": [
+      "When Will FreeCast, Inc. (NASDAQ:CAST) Become Profitable?"
+    ],
+    "scored_at": "2026-06-15T13:44:59"
+  },
+  "JRSH": {
+    "score": 0,
+    "raw_score": 52,
+    "grade": "LOW",
+    "reason": "Mixed sentiment: strong Q3 earnings but cautious dividend warnings temper enthusiasm.",
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\u2705 Volume 1003.2x average \u2014 very strong conviction",
+      "\u26a0\ufe0f Gap +53% \u2014 large gap, most upside already captured",
+      "\u2705 SPY +1.8% \u2014 rising market, tailwind for momentum plays",
+      "\u26a0\ufe0f Float 5.7M shares \u2014 small float, price can reverse sharply",
+      "\u26a0\ufe0f Down -29% from open \u2014 strong selling pressure today",
+      "\u2705 +7% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 0,
+      "gap": 15,
+      "market": 0,
+      "float": 10,
+      "intraday_move": 15,
+      "multiday_run": 0,
+      "total": 70
+    },
+    "headlines": [
+      "12 Consumer Discretionary Stocks Moving In Wednesday's Pre-Market Session",
+      "We Wouldn't Be Too Quick To Buy Jerash Holdings (US), Inc. (NASDAQ:JRSH) Before It Goes Ex-Dividend",
+      "For Aggressive Investors Only: 1 Under-the-Radar Stock That Just Started Drawing a Whole Lot of Attention",
+      "Should You Investigate Jerash Holdings (US), Inc. (NASDAQ:JRSH) At US$3.10?",
+      "Jerash Holdings (US) Inc (JRSH) Q3 2026 Earnings Call Highlights: Strong Revenue Growth and ..."
+    ],
+    "scored_at": "2026-06-15T13:44:47"
+  },
+  "AHMA": {
+    "score": 9,
+    "raw_score": 72,
+    "grade": "LOW",
+    "reason": "Positive sentiment on strong financials and uptrend momentum confirmation.",
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\u26a0\ufe0f Volume 2.6x average \u2014 moderate, below 5x threshold",
+      "\u2139\ufe0f Gap +37% \u2014 moderate gap, some room remains",
+      "\u2705 SPY +1.8% \u2014 rising market, tailwind for momentum plays",
+      "\u26a0\ufe0f Float 2.1M shares \u2014 very small float, high volatility both ways",
+      "\u2705 Up 5% from open \u2014 reasonable entry point",
+      "\u2705 +79% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 8,
+      "gap": 5,
+      "market": 0,
+      "float": 20,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 63
+    },
+    "headlines": [
+      "Ambitions Enterprise Management Co. L.L.C's (NASDAQ:AHMA) Stock's On An Uptrend: Are Strong Financials Guiding The Marke"
+    ],
+    "scored_at": "2026-06-15T13:44:54"
+  },
+  "SRXH": {
+    "score": 24,
+    "raw_score": 62,
+    "grade": "LOW",
+    "reason": "SRx Health investment news shows strategic diversification; mixed relevance to ticker.",
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\u26a0\ufe0f Volume 2.6x average \u2014 moderate, below 5x threshold",
+      "\u2705 Gap +1.4% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.7% \u2014 rising market, tailwind for momentum plays"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 8,
+      "gap": 0,
+      "market": 0,
+      "total": 38
+    },
+    "headlines": [
+      "SRx Health Decided To Invest In A Psychedelic Drug Company That Just Went Public \u2013 Here\u2019s What Aided The Decision",
+      "Why Is Opendoor (OPEN) Stock Rocketing Higher Today",
+      "Crypto Currents: Strategy, Galaxy Digital report Q4 earnings results",
+      "A Look At Opendoor Technologies (OPEN) Valuation As New Stake And Policy Support Refocus Investor Attention",
+      "How Investors Are Reacting To Opendoor Technologies (OPEN) After SRx Stake And CEO\u2019s Housing Policy Support"
+    ],
+    "scored_at": "2026-06-15T13:06:55"
+  },
+  "VUZI": {
+    "score": 12,
+    "raw_score": 62,
+    "grade": "LOW",
+    "reason": "Mixed signals: Amazon shipping deal positive, defense tech intriguing, but earnings miss unclear.",
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\ud83d\udeab Volume 1.6x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +9.0% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.7% \u2014 rising market, tailwind for momentum plays",
+      "\u2705 Up 0% from open \u2014 reasonable entry point",
+      "\u2705 -1% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 50
+    },
+    "headlines": [
+      "Vuzix (VUZI) Will Begin Shipping Its New Smart Glasses to Amazon This Quarter",
+      "Is Vuzix (VUZI) Quietly Redefining Its Defense Edge With New Covert AR Waveguide Tech?",
+      "Why Vuzix Stock Sank Today",
+      "Vuzix (VUZI) Q1 2026 Earnings Transcript",
+      "Vuzix Corporation Q1 2026 Earnings Call Summary"
+    ],
+    "scored_at": "2026-06-15T13:13:57"
+  },
+  "WOK": {
+    "score": 0,
+    "raw_score": 72,
+    "grade": "LOW",
+    "reason": "Legitimate partnerships and AI healthcare catalyst drive substantial overnight surge.",
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\ud83d\udeab Volume 2.0x average \u2014 very weak, no institutional interest",
+      "\u2705 Gap +9.9% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.8% \u2014 rising market, tailwind for momentum plays",
+      "\ud83d\udeab Float 0.9M shares \u2014 extremely tiny, severe dump risk after spike",
+      "\u2705 Up 4% from open \u2014 reasonable entry point",
+      "\u2705 -14% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 20,
+      "gap": 0,
+      "market": 0,
+      "float": 30,
+      "intraday_move": 0,
+      "multiday_run": 0,
+      "total": 80
+    },
+    "headlines": [
+      "WORK Medical Technology Group Is Trending Overnight \u2014 Here's Why WOK Stock Surged Over 69% In After-Hours Session",
+      "AI Healthcare and BioToken Partnership Expands WORK Medical\u2019s (WOK) Digital Asset Ambitions",
+      "BC-Most Active Stocks",
+      "WORK Medical and Xin Rui Hospital team up for healthcare AI applications"
+    ],
+    "scored_at": "2026-06-15T14:00:15"
+  },
+  "PRFX": {
+    "score": 27,
+    "raw_score": 72,
+    "grade": "LOW",
+    "reason": "Exclusive drug advancement news shows material catalyst with clinical significance.",
+    "warnings": [
+      "\u23f0 Late entry (after 3 PM) \u2014 less than 1 hour to close, very risky",
+      "\u2705 Volume 164.9x average \u2014 very strong conviction",
+      "\u2705 Gap +0.0% \u2014 manageable, catalyst not yet fully priced",
+      "\u2705 SPY +1.8% \u2014 rising market, tailwind for momentum plays",
+      "\u26a0\ufe0f Already up 81% from open \u2014 significant move, late entry risk",
+      "\u2705 +71% over 5 days \u2014 reasonable momentum"
+    ],
+    "penalties": {
+      "timing": 30,
+      "volume": 0,
+      "gap": 0,
+      "market": 0,
+      "float": 0,
+      "intraday_move": 15,
+      "multiday_run": 0,
+      "total": 45
+    },
+    "headlines": [
+      "Top Premarket Gainers",
+      "EXCLUSIVE: PRF Technologies Advances Drop-Less Drug For Cataract Surgery Pain",
+      "BC-Most Active Stocks"
+    ],
+    "scored_at": "2026-06-15T13:29:12"
+  }
+}

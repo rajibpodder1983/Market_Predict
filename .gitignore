@@ -1,0 +1,4 @@
+# ignore environment files
+.env
+predictions/.env
+

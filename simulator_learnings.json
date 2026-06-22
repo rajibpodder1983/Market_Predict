@@ -1,0 +1,50 @@
+[
+  {
+    "date": "2026-06-17",
+    "ticker": "EOSE",
+    "direction": "LONG",
+    "entry": 6.87,
+    "stop": 6.49,
+    "t1": 7.42,
+    "outcome": "STOP_HIT",
+    "pnl": -27.36,
+    "pnl_pct": -7.1,
+    "root_causes": [
+      "Early spike fade: peaked at $7.27 on bar 2 of 78, then sold off all day",
+      "Stock opened at $7.13 but AI score was None \u2014 no warning was available",
+      "Gap was moderate (+9%) but volume not exceptional \u2014 weak conviction",
+      "Stop was too wide relative to realistic move \u2014 $0.38 stop on a $0.55 ATR"
+    ],
+    "learnings": [
+      "Do NOT enter EOSE-type stocks that peak in first 3% of trading bars",
+      "When AI score is None (unscored), treat as SKIP \u2014 no data = no edge",
+      "Stocks opening above $5 with moderate gap (<15%) need 5x+ volume to be valid",
+      "Always wait for 2nd 5-min candle confirmation, not just 1st bar high"
+    ]
+  },
+  {
+    "date": "2026-06-17",
+    "ticker": "RXT",
+    "direction": "LONG",
+    "entry": 6.68,
+    "stop": 6.14,
+    "t1": 7.46,
+    "outcome": "STOP_HIT",
+    "pnl": -39.96,
+    "pnl_pct": -11.4,
+    "root_causes": [
+      "Early spike fade: peaked at $7.16 on bar 0 (pre-market), already fading at open",
+      "Peak was PRE-MARKET \u2014 by the time market opened, move was already 97% done",
+      "AI score was None \u2014 no confidence check was run before entry",
+      "Stock dropped -13.5% from peak to current \u2014 classic distribution pattern",
+      "Stop at $6.14 (-8.1%) was too wide; should have been $6.50 for tighter risk"
+    ],
+    "learnings": [
+      "NEVER enter a stock whose intraday peak was pre-market or bar 0",
+      "Pre-market peak = retail FOMO trap \u2014 early buyers selling into your entry",
+      "When AI score is None, run manual check before entering any trade",
+      "For stocks gapping +9-15%, the stop should be within 4-5% of entry, not 8%",
+      "RXT-type pattern: huge pre-market candle then open = immediate distribution"
+    ]
+  }
+]
